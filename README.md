@@ -38,7 +38,7 @@ python scripts/gen_html.py
 git add -A && git commit -m "refresh" && git push
 ```
 
-**自动更新**：`.github/workflows/refresh.yml` 每周一 06:00（UTC+8）跑一次，用完即弃的 runner 上执行同样流程，只在有变化时 commit。手动触发走 Actions 页面上的 *Run workflow*。
+**自动更新**：`.github/workflows/refresh.yml` 每天 03:00（UTC+8）跑一次，用完即弃的 runner 上执行同样流程，只在有变化时 commit。手动触发走 Actions 页面上的 *Run workflow*。
 
 ## 一次性设置
 
