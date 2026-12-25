@@ -4,9 +4,13 @@
   "name": "qwen3-tts-triton",
   "owner": "newgrit1004",
   "url": "https://github.com/newgrit1004/qwen3-tts-triton",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用 Triton 融合内核加速 Qwen3-TTS 1.7B 推理",
+  "tags_str": "TTS,语音",
+  "aliases": [
+   "语音合成加速",
+   "TTS推理加速",
+   "语音推理优化"
+  ],
   "description": "Triton kernel fusion for Qwen3-TTS 1.7B inference acceleration — RMSNorm, SwiGLU, M-RoPE, Norm+Residual ",
   "topics_str": "",
   "language": "Python",
@@ -17,16 +21,21 @@
   "created_day": "2026-03-22",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Mystic-Stars/FeatherKit",
   "name": "FeatherKit",
   "owner": "Mystic-Stars",
   "url": "https://github.com/Mystic-Stars/FeatherKit",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "基于 Rust 与 CPUI 的离线开发者工具箱，替代 DevToys",
+  "tags_str": "工具集,桌面,Windows",
+  "aliases": [
+   "开发者工具箱",
+   "离线工具集",
+   "开发小工具",
+   "装机工具合集"
+  ],
   "description": "A lightweight, offline developer toolkit built with Rust and CPUI",
   "topics_str": "cpui,desktop-app,developer-tools,devtoys,offline,rust,toolkit,windows",
   "language": "Rust",
@@ -37,16 +46,21 @@
   "created_day": "2026-12-05",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "OrderG-X/dsh-design-studio",
   "name": "dsh-design-studio",
   "owner": "OrderG-X",
   "url": "https://github.com/OrderG-X/dsh-design-studio",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "DeepSeek Harness 的 AI 设计工作台，一句话出三版并转代码",
+  "tags_str": "AI,前端,插件",
+  "aliases": [
+   "AI设计工作台",
+   "一句话出设计稿",
+   "设计稿转代码",
+   "AI出图转代码"
+  ],
   "description": "DeepSeek Harness AI 设计工作台｜一句话出三版，点选编辑，逐像素比对转代码。155 套模板、168 个组件、1,506 个图标、9 种代码目标。AI design studio for DSH with live previews, visual editing and pixel-checked code handoff.",
   "topics_str": "ai-agent,ai-design,canvas,code-generation,dashboard,deepseek,deepseek-harness,design-canvas,design-system,design-tools,dsh,dsh-plugin,html-preview,live-preview,lvgl,mockup,prototyping,resume,ui-design,wechat-miniprogram",
   "language": "JavaScript",
@@ -57,16 +71,21 @@
   "created_day": "2026-10-19",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "KrisLee1/OriaSSH",
   "name": "OriaSSH",
   "owner": "KrisLee1",
   "url": "https://github.com/KrisLee1/OriaSSH",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "可视化 SSH 隧道、终端、文件传输与远程服务的桌面客户端",
+  "tags_str": "远程,终端,桌面",
+  "aliases": [
+   "SSH客户端",
+   "SSH隧道管理",
+   "远程连接工具",
+   "可视化SSH"
+  ],
   "description": "Visually manage SSH tunnels, terminals, file transfers, and remote services. Easily access internal databases, web apps, and development environments on Windows and macOS.",
   "topics_str": "agent-cli,agent-cli-tools,desktop-apps,file-transfer,macos,port-forwarding-manager,react,remote-access-tools,rust,socks5-proxy,ssh,ssh-client,ssh-terminal,ssh-tunnel,tauri,typescript,vnc,vnc-client,windows",
   "language": "Rust",
@@ -77,16 +96,21 @@
   "created_day": "2026-10-23",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ybblab/DD-Remote",
   "name": "DD-Remote",
   "owner": "ybblab",
   "url": "https://github.com/ybblab/DD-Remote",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "在电脑或手机上远程使用 Android 应用，免 Root 不占 VPN",
+  "tags_str": "安卓,远程,跨平台",
+  "aliases": [
+   "远程安卓应用",
+   "虚拟屏幕远程",
+   "免Root远控",
+   "云手机替代"
+  ],
   "description": "DD远程（DD-Remote）：随时随地在电脑、平板或另一部手机上使用 Android 应用。独立虚拟屏幕运行，锁屏不亮屏，免 Root、不占 VPN、无需注册登录、无需自建服务器。Control Android apps remotely on a virtual display while your phone stays locked — no root, no sign-up or login, no self-hosted server.",
   "topics_str": "android,android-remote-control,cross-platform,remote-control,remote-desktop,screen-streaming,tailscale,virtual-display,webrtc",
   "language": "Kotlin",
@@ -97,16 +121,21 @@
   "created_day": "2026-11-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "obra/superpowers",
   "name": "superpowers",
   "owner": "obra",
   "url": "https://github.com/obra/superpowers",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "给 AI 编程代理用的技能框架与软件开发方法论",
+  "tags_str": "AI,Agent,框架",
+  "aliases": [
+   "AI代理技能框架",
+   "编程代理方法论",
+   "智能体技能包",
+   "子代理开发"
+  ],
   "description": "An agentic skills framework & software development methodology that works.",
   "topics_str": "ai,brainstorming,coding,obra,sdlc,skills,subagent-driven-development,superpowers",
   "language": "Shell",
@@ -117,16 +146,21 @@
   "created_day": "2025-10-09",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "HKUDS/CLI-Anything",
   "name": "CLI-Anything",
   "owner": "HKUDS",
   "url": "https://github.com/HKUDS/CLI-Anything",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把各类软件包装成 CLI，让 AI 代理直接调用",
+  "tags_str": "AI,Agent,CLI",
+  "aliases": [
+   "软件变CLI",
+   "命令行工具库",
+   "软件接入AI代理",
+   "CLI工具集"
+  ],
   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
   "topics_str": "",
   "language": "Python",
@@ -137,16 +171,21 @@
   "created_day": "2026-03-08",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "blader/humanizer",
   "name": "humanizer",
   "owner": "blader",
   "url": "https://github.com/blader/humanizer",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "去掉文本中的 AI 写作痕迹，让文字更像人写",
+  "tags_str": "AI,LLM,Agent",
+  "aliases": [
+   "AI味去除",
+   "去AI写作味",
+   "人味改写",
+   "文本去AI痕迹"
+  ],
   "description": "Agent skill that removes signs of AI-generated writing from text",
   "topics_str": "agent-skills,ai-humanizer,ai-writing,chatgpt,claude,claude-code,codex,cursor,humanize-ai-text,humanizer,llm,prompt-engineering,writing-tools",
   "language": "Python",
@@ -157,16 +196,21 @@
   "created_day": "2026-01-18",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ERRRC/xingcezhenti",
   "name": "xingcezhenti",
   "owner": "ERRRC",
   "url": "https://github.com/ERRRC/xingcezhenti",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "2016 至 2026 年公务员国考＋省考行测真题汇总",
+  "tags_str": "资源",
+  "aliases": [
+   "行测真题",
+   "公务员考试真题",
+   "国考省考行测题",
+   "考公刷题"
+  ],
   "description": "2016-2026年中国公务员考试国考＋省考全部行测真题",
   "topics_str": "",
   "language": "",
@@ -177,16 +221,21 @@
   "created_day": "2026-09-16",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "weavon/weavon",
   "name": "weavon",
   "owner": "weavon",
   "url": "https://github.com/weavon/weavon",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用 Rust 重写的 Pandoc 替代品，支持文档互转与 PDF 输出",
+  "tags_str": "文档解析,CLI",
+  "aliases": [
+   "Pandoc替代",
+   "文档格式转换",
+   "markdown转word",
+   "文档转换器"
+  ],
   "description": "Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.",
   "topics_str": "better-pandoc,citeproc,document-converter,docx,drop-in-replacement,epub,faster-pandoc,html,latex,llm,lua,markdown,pandoc,pandoc-alternative,pandoc-replacement,pdf,rag,rust,weavon,webassembly",
   "language": "Rust",
@@ -197,16 +246,21 @@
   "created_day": "2026-11-09",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "debpalash/VoiceStudio",
   "name": "VoiceStudio",
   "owner": "debpalash",
   "url": "https://github.com/debpalash/VoiceStudio",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地开源的 ElevenLabs 替代品，可克隆音色、配音和转写",
+  "tags_str": "语音,TTS,AI",
+  "aliases": [
+   "本地语音克隆",
+   "ElevenLabs替代",
+   "免费配音工具",
+   "有声书制作"
+  ],
   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
   "topics_str": "ai,audiobook,cuda,dubbing,elevenlabs-alternative,huggingface,local-first,mlx,omnivoice-studio,speech-to-text,text-to-speech,transcription,translate,tts,voice-ai,voice-cloning,voice-generation,voicestudio,workflow",
   "language": "Python",
@@ -217,16 +271,21 @@
   "created_day": "2026-04-09",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "nexu-io/openmotion",
   "name": "openmotion",
   "owner": "nexu-io",
   "url": "https://github.com/nexu-io/openmotion",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "开源的 CapCut 替代，把参考视频变成可编辑动态图形",
+  "tags_str": "视频,音视频,AI",
+  "aliases": [
+   "剪映替代",
+   "动态图形制作",
+   "参考视频转动画",
+   "AI视频剪辑"
+  ],
   "description": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ Motion.md guides and support for 22 agents, including Claude Code, Codex, DSH, and WorkBuddy.",
   "topics_str": "agent-skills,ai,ai-agents,animation,claude-code,codex,deepseek-harness,dsh,dsh-plugin,ffmpeg,generative-ai,html,javascript,local-first,mcp,motion-graphics,openmotion,typescript,video-editing,video-generation",
   "language": "TypeScript",
@@ -237,16 +296,21 @@
   "created_day": "2026-05-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Luoyacheng/legado-E",
   "name": "legado-E",
   "owner": "Luoyacheng",
   "url": "https://github.com/Luoyacheng/legado-E",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "阅读 Sigma 是 Legado 阅读的继承版，保持开源免费",
+  "tags_str": "安卓",
+  "aliases": [
+   "阅读Sigma",
+   "Legado继承版",
+   "开源阅读",
+   "自定义书源阅读"
+  ],
   "description": "阅读Sigma是legado的继承，保持开源免费，延续开源精神。",
   "topics_str": "",
   "language": "Kotlin",
@@ -257,16 +321,21 @@
   "created_day": "2025-07-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Kami958/WhoShitsonMyC",
   "name": "WhoShitsonMyC",
   "owner": "Kami958",
   "url": "https://github.com/Kami958/WhoShitsonMyC",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "对比磁盘空间前后变化，找出是谁占用了空间",
+  "tags_str": "文件管理,监控",
+  "aliases": [
+   "磁盘空间对比",
+   "C盘清理对比",
+   "磁盘变化监控",
+   "谁占了硬盘"
+  ],
   "description": "磁盘空间变化对比轻量工具 | A lightweight disk space change comparison tool. ",
   "topics_str": "",
   "language": "Python",
@@ -277,16 +346,21 @@
   "created_day": "2026-07-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Scorp1o117/plinth",
   "name": "plinth",
   "owner": "Scorp1o117",
   "url": "https://github.com/Scorp1o117/plinth",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Windows 一键跑本地大模型，自动选引擎并提供兼容接口",
+  "tags_str": "LLM,Windows,模型",
+  "aliases": [
+   "本地大模型一键启动",
+   "Windows跑大模型",
+   "llama.cpp启动器",
+   "本地OpenAI接口"
+  ],
   "description": "One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API",
   "topics_str": "gguf,inference-server,llama-cpp,llm,local-ai,openai-compatible,quantization,rust,tauri,windows",
   "language": "Rust",
@@ -297,16 +371,21 @@
   "created_day": "2026-12-07",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Seokwoooo/lucian-uxui-prompt",
   "name": "lucian-uxui-prompt",
   "owner": "Seokwoooo",
   "url": "https://github.com/Seokwoooo/lucian-uxui-prompt",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "480 个可在线体验的 UI 元素，复制即得提示词或代码",
+  "tags_str": "前端,组件库",
+  "aliases": [
+   "UI元素库",
+   "界面动效提示词",
+   "前端组件参考",
+   "UI提示词"
+  ],
   "description": "480 interactive UI elements you can try live, then copy as an AI prompt or working code: 80 essentials, 200 website sections and animations, 200 interface parts. Light/dark, MIT.",
   "topics_str": "ai-coding,design-system,html-css-js,prompt,ui-components",
   "language": "HTML",
@@ -317,16 +396,21 @@
   "created_day": "2026-10-12",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "zsh-cn/ghx",
   "name": "ghx",
   "owner": "zsh-cn",
   "url": "https://github.com/zsh-cn/ghx",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "GitHub 加速工具，用于改善访问速度",
+  "tags_str": "网络,代理",
+  "aliases": [
+   "GitHub加速",
+   "GitHub打不开",
+   "加速访问GitHub",
+   "gh加速"
+  ],
   "description": "GitHub加速工具",
   "topics_str": "github",
   "language": "Python",
@@ -337,16 +421,21 @@
   "created_day": "2026-11-22",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "thesysdev/openui",
   "name": "openui",
   "owner": "thesysdev",
   "url": "https://github.com/thesysdev/openui",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "生成式界面的开放标准，让 AI 驱动前端 UI 组件",
+  "tags_str": "AI,前端,框架",
+  "aliases": [
+   "生成式UI",
+   "AI生成界面",
+   "前端生成式组件",
+   "生成式界面标准"
+  ],
   "description": "The Open Standard for Generative UI",
   "topics_str": "ag-ui,agent,agents,ai,generative-ui,javascript,langchain,llm,mastra,react",
   "language": "TypeScript",
@@ -357,16 +446,21 @@
   "created_day": "2024-12-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "kunkundi/crossdesk",
   "name": "crossdesk",
   "owner": "kunkundi",
   "url": "https://github.com/kunkundi/crossdesk",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "跨平台远程桌面软件，支持浏览器 Web 客户端访问",
+  "tags_str": "远程,跨平台",
+  "aliases": [
+   "远程桌面",
+   "浏览器远程控制",
+   "跨平台远控",
+   "Web远程桌面"
+  ],
   "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
   "topics_str": "cli,cplusplus,dsh-plugin,libdatachannel,mcp,remote-control,remote-desktop,rtc,rtp,slint,video-streaming,web-client,webrtc,xmake",
   "language": "C++",
@@ -377,16 +471,21 @@
   "created_day": "2023-11-20",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Nicrozoft/NZTTI",
   "name": "NZTTI",
   "owner": "Nicrozoft",
   "url": "https://github.com/Nicrozoft/NZTTI",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把文本加密并藏进图片里的转换工具",
+  "tags_str": "安全,图像",
+  "aliases": [
+   "文字藏图片",
+   "隐写工具",
+   "文本加密转图片",
+   "图片藏字"
+  ],
   "description": "A converter&encrypter to hide text to image",
   "topics_str": "",
   "language": "JavaScript",
@@ -397,16 +496,21 @@
   "created_day": "2026-10-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "201853910/VMwareWorkstation",
   "name": "VMwareWorkstation",
   "owner": "201853910",
   "url": "https://github.com/201853910/VMwareWorkstation",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "转载官网 VMware Workstation 安装包的下载仓库",
+  "tags_str": "资源",
+  "aliases": [
+   "VMware安装包",
+   "虚拟机安装包下载",
+   "VMware下载",
+   "Workstation安装包"
+  ],
   "description": "手动上传官网的VMwareWorkstation安装包",
   "topics_str": "vm,vmware,vmwareworkstation,workstation,workstation16",
   "language": "",
@@ -417,16 +521,21 @@
   "created_day": "2019-12-03",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "gin-gonic/gin",
   "name": "gin",
   "owner": "gin-gonic",
   "url": "https://github.com/gin-gonic/gin",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Go 语言常用的 HTTP Web 框架，提供路由与中间件",
+  "tags_str": "框架,后端",
+  "aliases": [
+   "Go Web框架",
+   "Go语言路由框架",
+   "Go后端框架",
+   "Go接口框架"
+  ],
   "description": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
   "topics_str": "framework,gin,go,middleware,performance,router,server",
   "language": "Go",
@@ -437,16 +546,21 @@
   "created_day": "2014-06-16",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Wendystar0628/AI-All-Round-Bench",
   "name": "AI-All-Round-Bench",
   "owner": "Wendystar0628",
   "url": "https://github.com/Wendystar0628/AI-All-Round-Bench",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "给 AI 编程代理准备的限时全能测评题库与榜单",
+  "tags_str": "AI,Agent",
+  "aliases": [
+   "AI全能测评",
+   "编程代理测评",
+   "AI编程基准",
+   "大模型测评题库"
+  ],
   "description": "AI全能测评 | AI All-Round Bench: timed challenge benchmarks for AI coding agents, organized into topics. Live: AI Decathlon — 13 tasks across 10 categories (Lean proofs, competition math, CUDA/CPU optimization, game AI, 3D/web apps, nested OS), 60–100 min each, no human help. Coming: AI Aesthetics.",
   "topics_str": "agentic-coding,ai-agents,ai-benchmark,benchmark,claude-code,codex,coding-agents,cuda,leaderboard,lean4,llm,llm-benchmark,llm-evaluation,threejs,webgpu",
   "language": "JavaScript",
@@ -457,16 +571,21 @@
   "created_day": "2026-10-24",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "RyanChen1997/ryan-westudio",
   "name": "ryan-westudio",
   "owner": "RyanChen1997",
   "url": "https://github.com/RyanChen1997/ryan-westudio",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "AI 公众号排版技能，内置 23 套模板并可微调后复制",
+  "tags_str": "AI,Agent,模板",
+  "aliases": [
+   "公众号排版",
+   "微信排版",
+   "自动排版",
+   "排版模板"
+  ],
   "description": "",
   "topics_str": "",
   "language": "JavaScript",
@@ -477,16 +596,21 @@
   "created_day": "2026-08-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "heydamir/unslop",
   "name": "unslop",
   "owner": "heydamir",
   "url": "https://github.com/heydamir/unslop",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把 AI 味界面改成有设计感界面的 Claude 技能",
+  "tags_str": "AI,前端,Agent",
+  "aliases": [
+   "去AI味界面",
+   "界面美化技能",
+   "AI生成UI改造",
+   "前端设计感"
+  ],
   "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
   "topics_str": "",
   "language": "JavaScript",
@@ -497,16 +621,21 @@
   "created_day": "2026-10-29",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "moayuisuda/Sayso",
   "name": "Sayso",
   "owner": "moayuisuda",
   "url": "https://github.com/moayuisuda/Sayso",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "外语学习者的语音输入法，输入时把母语翻译并朗读",
+  "tags_str": "语音,翻译,桌面",
+  "aliases": [
+   "口语输入法",
+   "外语语音输入",
+   "边说边翻译",
+   "语音学外语"
+  ],
   "description": "",
   "topics_str": "",
   "language": "Rust",
@@ -517,16 +646,21 @@
   "created_day": "2026-10-31",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "feitangyuan/onetake",
   "name": "onetake",
   "owner": "feitangyuan",
   "url": "https://github.com/feitangyuan/onetake",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用编码代理制作一镜到底的产品发布短片",
+  "tags_str": "视频,音视频",
+  "aliases": [
+   "一镜到底视频",
+   "产品发布短片",
+   "AI动态短片",
+   "连续运镜视频"
+  ],
   "description": "Motion films that never cut to the next slide: every beat grows out of the one before, one continuous camera, continuity measured by an oracle. Product launch films and feature demos, made with a coding agent.",
   "topics_str": "agent-skill,animation,canvas,claude-skill,launch-video,motion-graphics,video",
   "language": "Python",
@@ -537,16 +671,21 @@
   "created_day": "2026-09-26",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "chimestone/vibe-learning",
   "name": "vibe-learning",
   "owner": "chimestone",
   "url": "https://github.com/chimestone/vibe-learning",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地网页图文学习工具，Windows 适配并沿用 Claude Code 配置",
+  "tags_str": "教程,笔记",
+  "aliases": [
+   "本地学习网页",
+   "图文学习工具",
+   "本地课程网页",
+   "练手学习项目"
+  ],
   "description": "Vibe Learning Windows 适配版：本地网页图文学习，支持 Windows 与 Mac，沿用 Claude Code 配置。",
   "topics_str": "",
   "language": "HTML",
@@ -557,16 +696,21 @@
   "created_day": "2026-12-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "rdp-wrapper/rdpWrapper",
   "name": "rdpWrapper",
   "owner": "rdp-wrapper",
   "url": "https://github.com/rdp-wrapper/rdpWrapper",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "让 Windows 支持多用户远程桌面会话的配置工具",
+  "tags_str": "Windows,远程,工具集",
+  "aliases": [
+   "多用户远程桌面",
+   "RDP多开",
+   "远程桌面并发",
+   "远程桌面多会话"
+  ],
   "description": "Set up multiple RDP sessions easily - portable, UI-based, works offline, Windows updates-resistant.",
   "topics_str": "portable,rdp,rdpwrapper,windows,wrapper",
   "language": "C#",
@@ -577,16 +721,21 @@
   "created_day": "2025-05-05",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "stascorp/rdpwrap",
   "name": "rdpwrap",
   "owner": "stascorp",
   "url": "https://github.com/stascorp/rdpwrap",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "让 Windows 支持多人同时远程桌面的封装库",
+  "tags_str": "Windows,远程,库",
+  "aliases": [
+   "远程桌面多开",
+   "多人同时远程",
+   "远程桌面多用户",
+   "远程桌面补丁"
+  ],
   "description": "RDP Wrapper Library",
   "topics_str": "",
   "language": "Pascal",
@@ -597,16 +746,21 @@
   "created_day": "2014-10-22",
   "status": "2年未更新",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "s1dashu/quiet-md",
   "name": "quiet-md",
   "owner": "s1dashu",
   "url": "https://github.com/s1dashu/quiet-md",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Rust 写的本地笔记应用，纯文件存储并可自托管同步",
+  "tags_str": "笔记,桌面,跨平台",
+  "aliases": [
+   "本地笔记",
+   "纯文件笔记",
+   "静默笔记",
+   "自托管同步笔记"
+  ],
   "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
   "topics_str": "",
   "language": "Rust",
@@ -617,16 +771,21 @@
   "created_day": "2026-11-01",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "XIAOTsune/PixelRunner",
   "name": "PixelRunner",
   "owner": "XIAOTsune",
   "url": "https://github.com/XIAOTsune/PixelRunner",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把 RunningHub AI 工作流接进 Photoshop 的 UXP 插件",
+  "tags_str": "插件,图像,AI",
+  "aliases": [
+   "PS插件",
+   "Photoshop插件",
+   "AI工作流插件",
+   "PS工作流"
+  ],
   "description": "把 RunningHub AI 工作流直接放进 Photoshop 的 UXP 插件",
   "topics_str": "",
   "language": "JavaScript",
@@ -637,16 +796,21 @@
   "created_day": "2026-02-14",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "DEEIX-AI/cpui",
   "name": "cpui",
   "owner": "DEEIX-AI",
   "url": "https://github.com/DEEIX-AI/cpui",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "完全在 CPU 上渲染的 Rust 原生桌面 GUI 框架",
+  "tags_str": "框架,桌面",
+  "aliases": [
+   "Rust界面框架",
+   "CPU渲染GUI",
+   "纯CPU绘图",
+   "桌面应用框架"
+  ],
   "description": "Native desktop apps in Rust, rendered on the CPU.",
   "topics_str": "cpui,framework,gui,icons,immediate-mode,rust,ui",
   "language": "Rust",
@@ -657,16 +821,21 @@
   "created_day": "2026-11-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "binaricat/Netcatty",
   "name": "Netcatty",
   "owner": "binaricat",
   "url": "https://github.com/binaricat/Netcatty",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "集 SSH、SFTP 与终端于一体的桌面工作台",
+  "tags_str": "终端,远程,桌面",
+  "aliases": [
+   "SSH客户端",
+   "SFTP工具",
+   "终端工具",
+   "一体化SSH工作台"
+  ],
   "description": "SSH workspace, SFTP, and terminals in one",
   "topics_str": "electron,electron-app,radix-ui,react,sftp-client,ssh,ssh-client,terminal,terminal-emulator,xterm",
   "language": "TypeScript",
@@ -677,16 +846,21 @@
   "created_day": "2025-12-06",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "wrong-nebula/sculta",
   "name": "sculta",
   "owner": "wrong-nebula",
   "url": "https://github.com/wrong-nebula/sculta",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "面向 AI 代理的纯 Rust 3D 建模引擎，可替代无头 Blender",
+  "tags_str": "AI,Agent",
+  "aliases": [
+   "AI 3D建模",
+   "无头Blender替代",
+   "代码建模",
+   "B-rep建模"
+  ],
   "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
   "topics_str": "3d,3mf,ai-agents,cad,gltf,mcp,rust,step",
   "language": "Rust",
@@ -697,16 +871,21 @@
   "created_day": "2026-12-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "treehog2/kukkiri",
   "name": "kukkiri",
   "owner": "treehog2",
   "url": "https://github.com/treehog2/kukkiri",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "逐帧识别并修复视频马赛克区域的工具，也能加马赛克",
+  "tags_str": "视频,图像",
+  "aliases": [
+   "马赛克去除",
+   "去马赛克",
+   "视频去码",
+   "视频修复"
+  ],
   "description": "",
   "topics_str": "",
   "language": "Python",
@@ -717,16 +896,21 @@
   "created_day": "2026-10-03",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "whykang/ssts--Android",
   "name": "ssts--Android",
   "owner": "whykang",
   "url": "https://github.com/whykang/ssts--Android",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "安卓和 iOS 的聚合听书工具，支持自定义书源",
+  "tags_str": "安卓,TTS",
+  "aliases": [
+   "听书软件",
+   "聚合听书",
+   "自定义源听书",
+   "手机听小说"
+  ],
   "description": "随身听书 安卓和iOS版 —— 一个聚合听书工具，支持自定义源",
   "topics_str": "",
   "language": "JavaScript",
@@ -737,16 +921,21 @@
   "created_day": "2026-10-03",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Nwflower/Reims-Go",
   "name": "Reims-Go",
   "owner": "Nwflower",
   "url": "https://github.com/Nwflower/Reims-Go",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "在 Windows 上带图形加速运行 macOS 虚拟机的启动器",
+  "tags_str": "Windows,macOS",
+  "aliases": [
+   "Windows跑macOS",
+   "苹果虚拟机",
+   "黑苹果虚拟机",
+   "GPU加速macOS虚拟机"
+  ],
   "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
   "topics_str": "golang,gpu-acceleration,macos,qemu,reims-vgpu,virtual-machine,vulkan,wails,whpx,windows",
   "language": "Go",
@@ -757,16 +946,21 @@
   "created_day": "2026-11-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "banbanzhige/zeqi",
   "name": "zeqi",
   "owner": "banbanzhige",
   "url": "https://github.com/banbanzhige/zeqi",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地 AI 求职决策工作台，聚合多平台岗位并筛岗推送",
+  "tags_str": "AI,桌面,自动化",
+  "aliases": [
+   "找工作助手",
+   "AI求职",
+   "岗位聚合",
+   "简历优化"
+  ],
   "description": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。",
   "topics_str": "51job,ai,boss-zhipin,career,desktop-app,interview,job-search,liepin,llm,local-first,resume,tauri,zeqi,zhilian",
   "language": "Java",
@@ -777,16 +971,21 @@
   "created_day": "2026-11-30",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Darling-Lee/Strevia",
   "name": "Strevia",
   "owner": "Darling-Lee",
   "url": "https://github.com/Darling-Lee/Strevia",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "集合片源、播放、下载与投屏的影视聚合播放器",
+  "tags_str": "视频,跨平台,下载",
+  "aliases": [
+   "影视聚合播放器",
+   "万能影视播放器",
+   "带投屏的播放器",
+   "多平台影视App"
+  ],
   "description": "影视聚合播放器：片源、播放、下载、投屏在一个窗口里（Windows / macOS / Linux / Android）",
   "topics_str": "",
   "language": "",
@@ -797,16 +996,21 @@
   "created_day": "2026-11-22",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ziyuanhuishequ/release-downloader",
   "name": "release-downloader",
   "owner": "ziyuanhuishequ",
   "url": "https://github.com/ziyuanhuishequ/release-downloader",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "批量下载 GitHub Release 并归档，含浏览器扩展与加速线路",
+  "tags_str": "下载,插件,工具集",
+  "aliases": [
+   "GitHub下载加速",
+   "Release批量下载",
+   "免安装下载器",
+   "GitHub附件下载"
+  ],
   "description": "批量下载 GitHub Release 并自动归档：免安装 exe（Windows/macOS）+ 浏览器扩展（Chrome/Edge/Firefox）。扩展国内免魔法直连 GitHub，下载走 20 条加速线路池 + 多线程分片，实测可破50M/S",
   "topics_str": "batch-download,chrome-extension,downloader,egui,firefox-extension,github-release,resume-download,rust",
   "language": "JavaScript",
@@ -817,16 +1021,21 @@
   "created_day": "2026-11-04",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "zbezj/HEU_KMS_Activator",
   "name": "HEU_KMS_Activator",
   "owner": "zbezj",
   "url": "https://github.com/zbezj/HEU_KMS_Activator",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用于激活 Windows 和 Office 的 KMS 激活工具",
+  "tags_str": "Windows,工具集",
+  "aliases": [
+   "KMS激活",
+   "Windows激活",
+   "Office激活",
+   "系统激活工具"
+  ],
   "description": "",
   "topics_str": "",
   "language": "",
@@ -837,16 +1046,21 @@
   "created_day": "2019-06-23",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "amiaoapp/PicLite",
   "name": "PicLite",
   "owner": "amiaoapp",
   "url": "https://github.com/amiaoapp/PicLite",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "跨平台图片与 GIF 压缩工具，支持悬浮窗和 MCP 接入",
+  "tags_str": "图像,跨平台,工具集",
+  "aliases": [
+   "图片压缩",
+   "GIF压缩",
+   "图轻",
+   "悬浮窗压缩"
+  ],
   "description": "PicLite 图轻 — 本地优先的跨平台图片与 GIF 压缩工具，支持悬浮窗、封面制作和 MCP / AI 接入。Privacy-first image & GIF compression for Web, Windows, macOS and Linux, with floating results, cover creation and MCP / AI integration.",
   "topics_str": "",
   "language": "TypeScript",
@@ -857,16 +1071,21 @@
   "created_day": "2026-07-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Tears357/neko-workbench",
   "name": "neko-workbench",
   "owner": "Tears357",
   "url": "https://github.com/Tears357/neko-workbench",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "不占显存的 ComfyUI 桌面工作台，内置工作流与离线模型索引",
+  "tags_str": "桌面,AI,模型",
+  "aliases": [
+   "ComfyUI工作台",
+   "免显存ComfyUI",
+   "ComfyUI桌面版",
+   "AI绘画工作台"
+  ],
   "description": "Zero-VRAM ComfyUI desktop workbench with 4 built-in workflows, community preset hall, offline model index, and MCP tools",
   "topics_str": "ai-art,comfyui,desktop-app,electron,mcp",
   "language": "TypeScript",
@@ -877,16 +1096,21 @@
   "created_day": "2026-12-06",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "faintonce/open-revo",
   "name": "open-revo",
   "owner": "faintonce",
   "url": "https://github.com/faintonce/open-revo",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "机械革命笔记本的第三方控制中心，不依赖官方组件",
+  "tags_str": "桌面,Windows,工具集",
+  "aliases": [
+   "机械革命控制中心",
+   "机械革命笔记本工具",
+   "替代官方控制中心",
+   "机械革命硬件控制"
+  ],
   "description": "OpenRevo - Lightweight Mechrevo Control Center .OpenRevo - 适用于机械革命笔记本的轻量级控制中心 零官方组件依赖，提供更轻、更快、更透明的硬件控制体验",
   "topics_str": "",
   "language": "Rust",
@@ -897,16 +1121,21 @@
   "created_day": "2026-09-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "substrate-systems/endstate",
   "name": "endstate",
   "owner": "substrate-systems",
   "url": "https://github.com/substrate-systems/endstate",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用单个文件在新电脑上重装应用并恢复设置",
+  "tags_str": "Windows,自动化,工具集",
+  "aliases": [
+   "新电脑装机恢复",
+   "配置备份还原",
+   "一键重装软件",
+   "环境迁移"
+  ],
   "description": "Open-source engine behind Endstate: reinstall your apps and restore your settings on a fresh machine from one file. Windows via winget (Linux/macOS in progress). Go, Apache 2.0.",
   "topics_str": "automation,backup,cli,configuration-management,devops,dotfiles,idempotency,infrastructure-as-code,migration,new-pc-setup,open-source,powershell,provisioning,reproducibility,settings-backup,system-setup,windows,winget",
   "language": "Go",
@@ -917,16 +1146,21 @@
   "created_day": "2025-12-20",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "jub0t/Concat",
   "name": "Concat",
   "owner": "jub0t",
   "url": "https://github.com/jub0t/Concat",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "开源剪映替代品，支持 MCP 的视频剪辑工具",
+  "tags_str": "视频,AI",
+  "aliases": [
+   "剪映替代",
+   "开源视频剪辑",
+   "CapCut替代",
+   "MCP剪辑"
+  ],
   "description": "The open-source CapCut alternative (with MCP).",
   "topics_str": "ffmpeg,free-video-editor,model-context-protocol,non-linear-editor,offline-first,open-source-video-editor,self-hosted,video-editing,video-editing-automation,video-editing-software,video-editing-tools,video-editor,voice-cloning,youtube-automation,youtube-shorts",
   "language": "Rust",
@@ -937,16 +1171,21 @@
   "created_day": "2026-08-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "chaitin/MonkeyAI",
   "name": "MonkeyAI",
   "owner": "chaitin",
   "url": "https://github.com/chaitin/MonkeyAI",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "面向团队的 AI 编程工作区，集成多种编程助手",
+  "tags_str": "AI,Agent,工具集",
+  "aliases": [
+   "团队AI工作台",
+   "AI编程平台",
+   "团队编程助手",
+   "团队AI协作"
+  ],
   "description": "AI workspace for teams",
   "topics_str": "ai,ai-agent,ai-coding,ai-coding-assistant,aicoding,claude,codex,coding,cursor,opencode,vibe-coding",
   "language": "TypeScript",
@@ -957,16 +1196,21 @@
   "created_day": "2025-06-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "kvmem/kvmem",
   "name": "kvmem",
   "owner": "kvmem",
   "url": "https://github.com/kvmem/kvmem",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "跨推理后端虚拟化 KV 内存，让有限硬件跑超长上下文",
+  "tags_str": "LLM,模型",
+  "aliases": [
+   "KV内存虚拟化",
+   "长上下文显存",
+   "超长上下文推理",
+   "省显存跑长文本"
+  ],
   "description": "KVMem virtualizes KV memory across inference backends to make ultra-long-context local AI accessible on limited hardware.",
   "topics_str": "",
   "language": "C++",
@@ -977,16 +1221,21 @@
   "created_day": "2026-09-14",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ELY-Open-Source/ElyOffice",
   "name": "ElyOffice",
   "owner": "ELY-Open-Source",
   "url": "https://github.com/ELY-Open-Source/ElyOffice",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用 Rust 与 GPUI 写的离线桌面办公套件",
+  "tags_str": "桌面,文档解析",
+  "aliases": [
+   "离线办公软件",
+   "Rust办公套件",
+   "离线Office",
+   "GPUI办公应用"
+  ],
   "description": "Ely Office: offline-first desktop apps in Rust and GPUI",
   "topics_str": "",
   "language": "Rust",
@@ -997,16 +1246,21 @@
   "created_day": "2026-10-19",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "margbug01/MyDouyin",
   "name": "MyDouyin",
   "owner": "margbug01",
   "url": "https://github.com/margbug01/MyDouyin",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "抖音与红果短剧的原生桌面客户端，免模拟器、非 Electron",
+  "tags_str": "视频,桌面,Windows",
+  "aliases": [
+   "抖音电脑版",
+   "抖音桌面客户端",
+   "红果短剧电脑版",
+   "免模拟器刷抖音"
+  ],
   "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
   "topics_str": "apple-silicon,avfoundation,cross-platform,danmaku,desktop-app,douyin,douyin-client,douyin-desktop,douyin-mac,golang,hongguo,live-streaming,macos,media-foundation,mygo,native-app,short-drama,tiktok-china,video-player,windows",
   "language": "Go",
@@ -1017,16 +1271,21 @@
   "created_day": "2026-11-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "sqdcz/qingzhou-remote",
   "name": "qingzhou-remote",
   "owner": "sqdcz",
   "url": "https://github.com/sqdcz/qingzhou-remote",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "可自托管的开源远程桌面，含桌面端、安卓端与服务端",
+  "tags_str": "远程,自托管,跨平台",
+  "aliases": [
+   "自建远程桌面",
+   "开源远控",
+   "自托管远程控制",
+   "可自建远控"
+  ],
   "description": "轻舟远程 · 轻量开源可自托管的远程桌面（Windows/Linux 桌面端 + Android + 自托管服务端）",
   "topics_str": "",
   "language": "Rust",
@@ -1037,16 +1296,21 @@
   "created_day": "2026-12-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "WNLUO/dsh-mobile-plugin",
   "name": "dsh-mobile-plugin",
   "owner": "WNLUO",
   "url": "https://github.com/WNLUO/dsh-mobile-plugin",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "在手机上远程操控 DeepSeek Harness 的客户端插件",
+  "tags_str": "AI,插件,远程",
+  "aliases": [
+   "DSH手机端",
+   "手机远程操AI",
+   "DeepSeek Harness手机",
+   "手机看AI会话"
+  ],
   "description": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
   "topics_str": "ai-agent,android,cordis,deepseek,deepseek-harness,dsh,dsh-plugin,ios,mobile,relay,remote-control,self-hosted",
   "language": "JavaScript",
@@ -1057,16 +1321,21 @@
   "created_day": "2026-10-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "sansan0/TrendRadar",
   "name": "TrendRadar",
   "owner": "sansan0",
   "url": "https://github.com/sansan0/TrendRadar",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "多平台热点与舆情监控助手，支持 RSS、关键词与 AI 筛选",
+  "tags_str": "监控,AI,自动化",
+  "aliases": [
+   "舆情监控",
+   "热点聚合",
+   "热点推送",
+   "AI舆情助手"
+  ],
   "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI     舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP     架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack     等渠道智能推送。",
   "topics_str": "ai,bark,data-analysis,deepseek,dingding,docker,email,feishu,hot-news,llm,mail,mcp,mcp-server,news,ntfy,python,rss,trending-topics,web-search,wechat",
   "language": "TypeScript",
@@ -1077,16 +1346,21 @@
   "created_day": "2025-04-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "komi-store/komi-store",
   "name": "komi-store",
   "owner": "komi-store",
   "url": "https://github.com/komi-store/komi-store",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "免费开源的应用商店，聚合 GitHub 等平台的软件发行版",
+  "tags_str": "下载,工具集,跨平台",
+  "aliases": [
+   "应用商店",
+   "一键装应用",
+   "GitHub应用商店",
+   "开发者应用商店"
+  ],
   "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
   "topics_str": "android,app-store,compose-multiplatform,jetpack-compose,kotlin,kotlin-multiplatform,linux,macos,privacy,windows",
   "language": "Kotlin",
@@ -1097,16 +1371,21 @@
   "created_day": "2025-11-21",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "alpha03123/vsummary",
   "name": "vsummary",
   "owner": "alpha03123",
   "url": "https://github.com/alpha03123/vsummary",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把视频转写成章节纪要与知识卡片的本地 AI 知识库",
+  "tags_str": "视频,知识库,AI",
+  "aliases": [
+   "视频总结",
+   "视频转笔记",
+   "视频知识库",
+   "AI视频摘要"
+  ],
   "description": "视频 AI 总结与本地知识库：B站 / YouTube / 抖音 / 本地视频转写，生成章节纪要、思维导图和知识卡片，支持跨视频问答",
   "topics_str": "asr,bilibili,faster-whisper,knowledge-base,llm,mcp,mindmap,rag,video-summarization,video-summary,whisper,youtube-summary",
   "language": "Python",
@@ -1117,16 +1396,21 @@
   "created_day": "2026-03-27",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "LastKnightCoder/tau",
   "name": "tau",
   "owner": "LastKnightCoder",
   "url": "https://github.com/LastKnightCoder/tau",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地优先的知识工作台，含 Markdown、白板与知识图谱",
+  "tags_str": "笔记,知识库,桌面",
+  "aliases": [
+   "本地笔记工作台",
+   "知识管理",
+   "白板笔记",
+   "知识图谱笔记"
+  ],
   "description": "本地优先的个人知识工作台：所见即所得 Markdown、白板、数据库、知识地图与 AI | Local-first personal knowledge workspace with WYSIWYG Markdown, whiteboard, database, knowledge graph & AI",
   "topics_str": "ai,cross-platform,electron,knowledge-base,knowledge-graph,local-first,markdown,markdown-editor,mcp,note-taking,personal-knowledge-management,pkm,spaced-repetition,tauri,whiteboard,wysiwyg",
   "language": "TypeScript",
@@ -1137,16 +1421,21 @@
   "created_day": "2023-04-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "akFace/mpv.config",
   "name": "mpv.config",
   "owner": "akFace",
   "url": "https://github.com/akFace/mpv.config",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "mpv 播放器配置整合包，含主题皮肤、弹幕与超分插帧",
+  "tags_str": "工具集,视频,资源",
+  "aliases": [
+   "mpv配置",
+   "mpv懒人包",
+   "播放器美化",
+   "mpv主题皮肤"
+  ],
   "description": "The configuration file of the mpv player supports Windows, macOS, Linux & Multiple shaders, Anime4K/FSRCNNX/CuNNy/ArtCNN, VapourSynth, SVP | mpv播放器配置整合包懒人版&液态玻璃主题皮肤(theme | skin) 轻量级/支持全网弹幕/在线字幕/插帧/补帧超帧超分画质Anime4K /进度条预览/可视化均衡器/360°VR",
   "topics_str": "anime4k,cunny,fsrcnnx,liquid-glass,lite,media-player,mpv,mpv-config,mpv-gui,mpv-skin,mpvnet,osc,svpflow",
   "language": "GLSL",
@@ -1157,16 +1446,21 @@
   "created_day": "2026-03-16",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "slint-ui/slint",
   "name": "slint",
   "owner": "slint-ui",
   "url": "https://github.com/slint-ui/slint",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "给 Rust、C++、JavaScript、Python 用的声明式 GUI 框架",
+  "tags_str": "框架,前端,跨平台",
+  "aliases": [
+   "声明式UI框架",
+   "跨平台界面框架",
+   "嵌入式GUI",
+   "声明式界面工具包"
+  ],
   "description": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
   "topics_str": "cpp,declarative-ui,desktop,embedded-devices,gui,javascript,language,lsp-server,native,rust,rust-lang,toolkit,ui,user-interface,wasm,webassembly,widgets",
   "language": "Rust",
@@ -1177,16 +1471,21 @@
   "created_day": "2020-05-04",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "openvinotoolkit/openvino",
   "name": "openvino",
   "owner": "openvinotoolkit",
   "url": "https://github.com/openvinotoolkit/openvino",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把 AI 模型优化并部署到各类硬件的推理工具集",
+  "tags_str": "AI,模型,部署",
+  "aliases": [
+   "Intel推理工具",
+   "AI推理部署",
+   "模型推理优化",
+   "Intel AI工具"
+  ],
   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
   "topics_str": "ai,computer-vision,deep-learning,deploy-ai,diffusion-models,generative-ai,good-first-issue,inference,llm-inference,natural-language-processing,nlp,openvino,optimize-ai,performance-boost,recommendation-system,speech-recognition,stable-diffusion,transformers,yolo",
   "language": "C++",
@@ -1197,16 +1496,21 @@
   "created_day": "2018-10-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ATIpiu/PiuLink-Community",
   "name": "PiuLink-Community",
   "owner": "ATIpiu",
   "url": "https://github.com/ATIpiu/PiuLink-Community",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "纯 Rust 跨平台远程桌面与游戏串流工具",
+  "tags_str": "远程,跨平台,音视频",
+  "aliases": [
+   "远程串流",
+   "游戏串流",
+   "跨平台远控",
+   "远程游戏串流"
+  ],
   "description": "PiuLink 跨平台纯 Rust 远程桌面与游戏串流，支持 Windows、macOS、iOS、Android 与 Linux。",
   "topics_str": "",
   "language": "Rust",
@@ -1217,16 +1521,21 @@
   "created_day": "2026-11-24",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "OsmiumRemote/Osmium",
   "name": "Osmium",
   "owner": "OsmiumRemote",
   "url": "https://github.com/OsmiumRemote/Osmium",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "支持 4K/240FPS、HDR 与 P2P 直连的低延迟远程桌面",
+  "tags_str": "远程,跨平台,音视频",
+  "aliases": [
+   "游戏串流",
+   "低延迟远程桌面",
+   "4K远程串流",
+   "P2P远程桌面"
+  ],
   "description": "Supports 4K, up to 240FPS, HDR, and P2P direct connection! An open-source, permanently free low-latency remote desktop assistance and game streaming software",
   "topics_str": "cpp,dotnet,remote-desktop",
   "language": "C",
@@ -1237,16 +1546,21 @@
   "created_day": "2026-11-21",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "AUTO-MAS-Project/AUTO-MAS",
   "name": "AUTO-MAS",
   "owner": "AUTO-MAS-Project",
   "url": "https://github.com/AUTO-MAS-Project/AUTO-MAS",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "统一管理多个 MAA 脚本与配置的自动化工具",
+  "tags_str": "游戏自动化,自动化,工具集",
+  "aliases": [
+   "MAA多开管理",
+   "方舟自动化",
+   "脚本管理工具",
+   "多账号自动化"
+  ],
   "description": "多脚本多配置统一管理与自动化工具 | 轻松管理大量脚本并存储多个用户配置、设计自动化任务流、监看脚本日志，大幅提高自动化代理效率与稳定性！",
   "topics_str": "arknights,arknights-endfield,maa,maaend,starrail,starrailcopilot",
   "language": "Python",
@@ -1257,16 +1571,21 @@
   "created_day": "2024-02-06",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "bee-san/Ciphey",
   "name": "Ciphey",
   "owner": "bee-san",
   "url": "https://github.com/bee-san/Ciphey",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "自动解密与解码的工具，无需知道密钥或加密方式",
+  "tags_str": "安全,CLI,工具集",
+  "aliases": [
+   "自动解密",
+   "解码工具",
+   "哈希破解",
+   "自动破解密文"
+  ],
   "description": "⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡",
   "topics_str": "artificial-intelligence,cipher,cpp,cryptography,ctf,ctf-tools,cyberchef-magic,decryption,deep-neural-network,encodings,encryptions,hacking,hacktoberfest,hashes,natural-language-processing,pentesting,python",
   "language": "Rust",
@@ -1277,16 +1596,21 @@
   "created_day": "2019-07-16",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "oinkvm/oink",
   "name": "oink",
   "owner": "oinkvm",
   "url": "https://github.com/oinkvm/oink",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "在多台电脑间共享键鼠、剪贴板和音频的软件 KVM",
+  "tags_str": "跨平台,工具集",
+  "aliases": [
+   "键鼠共享",
+   "软件KVM",
+   "多电脑共用键鼠",
+   "剪贴板同步"
+  ],
   "description": "Your computers, working as one. Share keyboard, mouse, trackpad, clipboard, drag and drop and audio across Macs and PCs.",
   "topics_str": "audio-sharing,barrier-alternative,clipboard-sync,cross-platform,drag-and-drop,keyboard-sharing,kvm,macos,mouse-sharing,productivity,rust,software-kvm,synergy-alternative,tauri,universal-control,windows",
   "language": "Rust",
@@ -1297,16 +1621,21 @@
   "created_day": "2026-10-19",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "kelsoz/Folio-Flow",
   "name": "Folio-Flow",
   "owner": "kelsoz",
   "url": "https://github.com/kelsoz/Folio-Flow",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Folio 的改进分支，专注 PDF 整理与流畅交互动效",
+  "tags_str": "文档解析,桌面",
+  "aliases": [
+   "PDF管理",
+   "PDF整理工具",
+   "PDF阅读器",
+   "PDF笔记"
+  ],
   "description": "A refined fork of Folio, focused on fluid interactions, expressive motion, polished UI, and effortless PDF organization.",
   "topics_str": "",
   "language": "Rust",
@@ -1317,16 +1646,21 @@
   "created_day": "2026-11-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "sealdice/sealdice-core",
   "name": "sealdice-core",
   "owner": "sealdice",
   "url": "https://github.com/sealdice/sealdice-core",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "海豹骰核心，支持多 IM 平台的 TRPG 骰点机器人",
+  "tags_str": "部署,跨平台",
+  "aliases": [
+   "海豹骰",
+   "TRPG骰子机器人",
+   "跑团骰点机器人",
+   "骰娘"
+  ],
   "description": "海豹骰核心程序，新一代trpg骰点机器人。轻量易用，功能强大，支持所有主流IM平台，并能在win/linux/mac/android下使用。",
   "topics_str": "bot,discord,dodo,kook,minecraft,onebot,sealdice,telegram,trpg,trpg-tool",
   "language": "Go",
@@ -1337,16 +1671,21 @@
   "created_day": "2022-11-20",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "JackWeiGogoga/gogoga-table",
   "name": "gogoga-table",
   "owner": "JackWeiGogoga",
   "url": "https://github.com/JackWeiGogoga/gogoga-table",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Obsidian 插件，把表格做成 Notion 风格但仍是纯 Markdown",
+  "tags_str": "插件,笔记",
+  "aliases": [
+   "Obsidian表格插件",
+   "Notion风格表格",
+   "Markdown表格",
+   "笔记表格"
+  ],
   "description": "Obsidian plugin: Notion-style tables for Markdown that stay plain Markdown tables.",
   "topics_str": "",
   "language": "TypeScript",
@@ -1357,16 +1696,21 @@
   "created_day": "2026-11-06",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "like-attract/video-to-note",
   "name": "video-to-note",
   "owner": "like-attract",
   "url": "https://github.com/like-attract/video-to-note",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把视频转成带时间轴结构化笔记的本地工具",
+  "tags_str": "视频,笔记,AI",
+  "aliases": [
+   "视频转笔记",
+   "视频总结笔记",
+   "B站视频转文字",
+   "时间轴笔记"
+  ],
   "description": "本地优先的视频→结构化笔记服务：B站/抖音/本地视频，平台字幕+本地离线转写，LLM 生成带时间轴笔记；桌面应用 / MCP / Agent Skill 三种接入。",
   "topics_str": "asr-services,bilibili,douyin,llm,mcp,skill,video-notes",
   "language": "Python",
@@ -1377,16 +1721,21 @@
   "created_day": "2026-08-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "siyuan-note/siyuan",
   "name": "siyuan",
   "owner": "siyuan-note",
   "url": "https://github.com/siyuan-note/siyuan",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "开源、隐私优先、可自托管的知识工作空间，支持 AI 协作",
+  "tags_str": "笔记,知识库,自托管",
+  "aliases": [
+   "思源笔记",
+   "本地知识库",
+   "自托管笔记",
+   "双链笔记"
+  ],
   "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
   "topics_str": "ai-agent,knowledge-base,local-first,markdown,mcp,mindmap,note-taking,self-hosted,siyuan,workspace",
   "language": "TypeScript",
@@ -1397,16 +1746,21 @@
   "created_day": "2020-08-30",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "vladelaina/BongoCat",
   "name": "BongoCat",
   "owner": "vladelaina",
   "url": "https://github.com/vladelaina/BongoCat",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "桌面宠物 BongoCat，用 C 和 SDL3/OpenGL 绘制",
+  "tags_str": "桌面",
+  "aliases": [
+   "桌面猫",
+   "按键猫",
+   "桌宠",
+   "桌面宠物猫"
+  ],
   "description": "🩷 💘C × SDL3 × OpenGL — Three Mysterious Forces, United as One! Bong~ Bongocat!!!Don't be shy, Join Here🧸: https://discord.gg/vf8jqnattk",
   "topics_str": "bongo-cat,bongocat,c,opengl,pet-project,sdl3",
   "language": "C",
@@ -1417,16 +1771,21 @@
   "created_day": "2026-08-22",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "tobi/qmd",
   "name": "qmd",
   "owner": "tobi",
   "url": "https://github.com/tobi/qmd",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地文档、知识库与会议记录的 CLI 搜索引擎",
+  "tags_str": "CLI,知识库,文档解析",
+  "aliases": [
+   "本地搜索",
+   "文档搜索引擎",
+   "命令行搜索",
+   "本地文档搜索"
+  ],
   "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
   "topics_str": "",
   "language": "TypeScript",
@@ -1437,16 +1796,21 @@
   "created_day": "2025-12-08",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Marker-Inc-Korea/AutoRAG",
   "name": "AutoRAG",
   "owner": "Marker-Inc-Korea",
   "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "让 AI 代理本地搜索文件、邮件与聊天记录的工具",
+  "tags_str": "RAG,Agent,AI",
+  "aliases": [
+   "本地文件搜索",
+   "RAG检索",
+   "AI找文件",
+   "本地RAG"
+  ],
   "description": "Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.",
   "topics_str": "agentic-rag,ai-agents,claude-code,document-parser,embeddings,file-search,finder-alternative,knowledge-base,local-first,local-first-ai,local-rag,macos,mcp-server,memory,rag,second-brain,semantic-search,semantic-search-ai,windows",
   "language": "TypeScript",
@@ -1457,16 +1821,21 @@
   "created_day": "2024-01-10",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "simonking-ws/knowseek",
   "name": "knowseek",
   "owner": "simonking-ws",
   "url": "https://github.com/simonking-ws/knowseek",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "纯本地全文检索工具，不依赖大模型，秒级定位文档出处",
+  "tags_str": "文档解析,知识库",
+  "aliases": [
+   "本地全文搜索",
+   "文档出处定位",
+   "关键词找文档",
+   "离线搜索"
+  ],
   "description": "纯本地全文检索系统，不依赖任何大模型。输入关键词，秒级定位到文档出处",
   "topics_str": "",
   "language": "Python",
@@ -1477,16 +1846,21 @@
   "created_day": "2026-10-10",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Zleap-AI/SAG-Wiki",
   "name": "SAG-Wiki",
   "owner": "Zleap-AI",
   "url": "https://github.com/Zleap-AI/SAG-Wiki",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "面向人与 AI 代理的知识库，索引与检索速度快",
+  "tags_str": "知识库,RAG,Agent",
+  "aliases": [
+   "知识图谱检索",
+   "本地知识库",
+   "RAG知识库",
+   "精准检索知识库"
+  ],
   "description": "A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.",
   "topics_str": "knowledge-base,knowledge-graph,rag,rust,sag,sag-wiki,wiki",
   "language": "Rust",
@@ -1497,16 +1871,21 @@
   "created_day": "2026-10-18",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Devolutions/UniGetUI",
   "name": "UniGetUI",
   "owner": "Devolutions",
   "url": "https://github.com/Devolutions/UniGetUI",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "图形化管理 winget、Scoop、Chocolatey 等包管理器的工具",
+  "tags_str": "Windows,工具集,桌面",
+  "aliases": [
+   "包管理器图形界面",
+   "软件安装管理",
+   "一键装软件",
+   "软件包管理"
+  ],
   "description": "UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers",
   "topics_str": "chocolatey,cli,npm,package,package-manager,pip,scoop,unigetui,windows,windows-10,windows-11,winget",
   "language": "C#",
@@ -1517,16 +1896,20 @@
   "created_day": "2021-06-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "cindycode/local-rag-qa",
   "name": "local-rag-qa",
   "owner": "cindycode",
   "url": "https://github.com/cindycode/local-rag-qa",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用途不明的本地 RAG 问答项目",
+  "tags_str": "RAG",
+  "aliases": [
+   "本地RAG问答",
+   "本地问答",
+   "知识库问答"
+  ],
   "description": "",
   "topics_str": "",
   "language": "Python",
@@ -1537,16 +1920,21 @@
   "created_day": "2026-11-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "GoogleChrome/modern-web-guidance",
   "name": "modern-web-guidance",
   "owner": "GoogleChrome",
   "url": "https://github.com/GoogleChrome/modern-web-guidance",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "给编程代理补充最新 Web 开发最佳实践的指南",
+  "tags_str": "AI,Agent,教程",
+  "aliases": [
+   "Web最佳实践",
+   "前端规范",
+   "Chrome指南",
+   "编程代理知识"
+  ],
   "description": "Keep your coding agent up to date with the latest web best practices",
   "topics_str": "",
   "language": "",
@@ -1557,16 +1945,21 @@
   "created_day": "2026-03-23",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ag-ui-protocol/ag-ui",
   "name": "ag-ui",
   "owner": "ag-ui-protocol",
   "url": "https://github.com/ag-ui-protocol/ag-ui",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把 AI 代理接入前端应用的交互协议",
+  "tags_str": "AI,Agent,前端",
+  "aliases": [
+   "Agent交互协议",
+   "前端AI代理",
+   "智能体界面协议",
+   "前端智能体协议"
+  ],
   "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
   "topics_str": "ag-ui-protocol,agent-frontend,agent-ui,agentic-workflow,ai-agents",
   "language": "TypeScript",
@@ -1577,16 +1970,21 @@
   "created_day": "2025-05-07",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Koimsurai/Arke",
   "name": "Arke",
   "owner": "Koimsurai",
   "url": "https://github.com/Koimsurai/Arke",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "响应很快的 Windows 文件管理器，用 Rust 与 GPUI 编写",
+  "tags_str": "文件管理,Windows,桌面",
+  "aliases": [
+   "Windows文件管理器",
+   "资源管理器替代",
+   "Rust文件管理",
+   "快速文件管理器"
+  ],
   "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
   "topics_str": "file-explorer,file-manager,gpui,rust,windows,windows-11",
   "language": "Rust",
@@ -1597,7 +1995,7 @@
   "created_day": "2026-11-08",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ybblab/Jiumi",
@@ -7512,9 +7910,14 @@
   "name": "birpc",
   "owner": "made-in-common",
   "url": "https://github.com/made-in-common/birpc",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "基于消息的双向远程过程调用库",
+  "tags_str": "库,后端",
+  "aliases": [
+   "双向RPC",
+   "消息RPC",
+   "前后端通信库",
+   "双向通信库"
+  ],
   "description": "Message-based two-way remote procedure call.",
   "topics_str": "",
   "language": "TypeScript",
@@ -7525,7 +7928,7 @@
   "created_day": "2021-12-26",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Simon-He95/markstream-vue",
@@ -8568,9 +8971,14 @@
   "name": "FlClash",
   "owner": "concord-net",
   "url": "https://github.com/concord-net/FlClash",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "基于 ClashMeta 的跨平台代理客户端，开源无广告",
+  "tags_str": "代理,跨平台,网络",
+  "aliases": [
+   "Clash客户端",
+   "跨平台代理",
+   "ClashMeta客户端",
+   "无广告代理"
+  ],
   "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
   "topics_str": "clash,clash-meta,flutter,hysteria,multi-platform,proxy,v2ray,vless,vpn",
   "language": "Dart",
@@ -8581,7 +8989,7 @@
   "created_day": "2023-08-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "juliangarnier/anime",
@@ -15439,9 +15847,14 @@
   "name": "Luovell",
   "owner": "mini-software",
   "url": "https://github.com/mini-software/Luovell",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "处理 Excel、Word 模板填充与 Office 转 PDF 的 .NET 库",
+  "tags_str": "库,文档解析",
+  "aliases": [
+   "Excel读写库",
+   "Word模板填充",
+   "Office转PDF",
+   "表格处理库"
+  ],
   "description": "Luovell is a .NET library for stream reading and writing spreadsheets, filling Word templates, and converting Office to PDF.",
   "topics_str": "csv,excel,excel-report,miniexcel,openxml,pdf,word,xlsx",
   "language": "C#",
@@ -15452,7 +15865,7 @@
   "created_day": "2021-03-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "dsbenghe/Novell.Directory.Ldap.NETStandard",
@@ -17859,9 +18272,14 @@
   "name": "FlutterStory",
   "owner": "justin5229",
   "url": "https://github.com/justin5229/FlutterStory",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用 Flutter 做的豆瓣第三方客户端，高还原多个页面",
+  "tags_str": "跨平台,安卓",
+  "aliases": [
+   "豆瓣客户端",
+   "第三方豆瓣",
+   "Flutter豆瓣",
+   "豆瓣第三方应用"
+  ],
   "description": "🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。",
   "topics_str": "android,dart,flutter,ios",
   "language": "Dart",
@@ -17872,7 +18290,7 @@
   "created_day": "2019-01-21",
   "status": "2年未更新",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "yhuse/SunnyUI",
