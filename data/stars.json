@@ -4,9 +4,13 @@
   "name": "dsh-connect-workbuddy",
   "owner": "dingminhua",
   "url": "https://github.com/dingminhua/dsh-connect-workbuddy",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把本机已登录的WorkBuddy模型接入DeepSeek Harness并查额度",
+  "tags_str": "插件,模型",
+  "aliases": [
+   "WorkBuddy接入DSH",
+   "查看WorkBuddy余额",
+   "连接WorkBuddy模型"
+  ],
   "description": "Connect locally signed-in WorkBuddy models to DeepSeek Harness with a read-only credits overview and model management.",
   "topics_str": "dsh-plugin,dsh-plugin-market,dsh-plugins",
   "language": "TypeScript",
@@ -17,16 +21,20 @@
   "created_day": "2026-08-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "cheng8214/LenoMusic",
   "name": "LenoMusic",
   "owner": "cheng8214",
   "url": "https://github.com/cheng8214/LenoMusic",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "支持酷我、酷狗、QQ音乐无损下载的音乐下载软件",
+  "tags_str": "下载,音视频",
+  "aliases": [
+   "无损音乐下载",
+   "酷我酷狗下载器",
+   "QQ音乐下载"
+  ],
   "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
   "topics_str": "",
   "language": "PowerShell",
@@ -37,16 +45,20 @@
   "created_day": "2026-10-08",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "hindsightai/hindsight",
   "name": "hindsight",
   "owner": "hindsightai",
   "url": "https://github.com/hindsightai/hindsight",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "给Agent存长期记忆并随使用学习的记忆系统",
+  "tags_str": "Agent,LLM",
+  "aliases": [
+   "Agent记忆",
+   "智能体长期记忆",
+   "会学习的记忆库"
+  ],
   "description": "Hindsight: Agent Memory That Learns",
   "topics_str": "agentic-ai,agents,ai-memory,memory",
   "language": "Python",
@@ -57,16 +69,20 @@
   "created_day": "2025-10-30",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ch6vip/novel-sound",
   "name": "novel-sound",
   "owner": "ch6vip",
   "url": "https://github.com/ch6vip/novel-sound",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "无广告聚合小说、短剧、漫剧、听书、漫画的客户端",
+  "tags_str": "资源,安卓,跨平台",
+  "aliases": [
+   "什锦铺",
+   "免费看小说短剧",
+   "聚合听书漫画"
+  ],
   "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
   "topics_str": "android,audiobook,dart,ebook,flutter,linux,manga,novel,rust,short-drama,windows",
   "language": "Dart",
@@ -77,16 +93,20 @@
   "created_day": "2026-09-01",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Maicy0609/fanqie-api-collection",
   "name": "fanqie-api-collection",
   "owner": "Maicy0609",
   "url": "https://github.com/Maicy0609/fanqie-api-collection",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Rust写的番茄小说短剧漫画听书HTTP接口后端",
+  "tags_str": "后端,资源",
+  "aliases": [
+   "番茄小说接口",
+   "番茄短剧API",
+   "番茄听书接口"
+  ],
   "description": "由 Rust 编写的番茄小说/短剧/漫画/听书的独立 HTTP 轻量后端",
   "topics_str": "",
   "language": "Rust",
@@ -97,16 +117,20 @@
   "created_day": "2026-10-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "wordshub/free-font",
   "name": "free-font",
   "owner": "wordshub",
   "url": "https://github.com/wordshub/free-font",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "收录可商用免费字体并标注授权出处的合集",
+  "tags_str": "资源",
+  "aliases": [
+   "免费商用字体",
+   "可商用字体",
+   "免费字体下载"
+  ],
   "description": "大概是2020年最全的免费可商用字体，这里收录的商免字体都能找到明确的授权出处，可以放心使用，持续更新中...",
   "topics_str": "cjk,font,free,opentype,sil",
   "language": "JavaScript",
@@ -117,7 +141,7 @@
   "created_day": "2020-01-08",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "newgrit1004/qwen3-tts-triton",
@@ -15945,9 +15969,13 @@
   "name": "luovell",
   "owner": "apache",
   "url": "https://github.com/apache/luovell",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Apache开源的.NET文档库，处理Excel、Word和PDF",
+  "tags_str": "库,文档解析",
+  "aliases": [
+   "Apache文档库",
+   "Excel文档处理",
+   "Word和PDF处理"
+  ],
   "description": "Apache Luovell is a .NET toolkit for Excel, Word, and PDF documents.",
   "topics_str": "apache,csharp,csv,documents,docx,dotnet,excel,excel-report,luovell,miniexcel,office,openxml,pdf,powerpoint,word,xlsx",
   "language": "C#",
@@ -15958,7 +15986,7 @@
   "created_day": "2021-03-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "dsbenghe/Novell.Directory.Ldap.NETStandard",
@@ -16583,9 +16611,13 @@
   "name": "UniversalThroat",
   "owner": "babysor",
   "url": "https://github.com/babysor/UniversalThroat",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "实时模拟喉咙发声的语音合成项目，支持TTS",
+  "tags_str": "语音,TTS",
+  "aliases": [
+   "模拟喉咙",
+   "喉咙发声",
+   "实时语音合成"
+  ],
   "description": "🚀 Mock a throat to speak, in real-time",
   "topics_str": "physical-ai,speech,text-to-speech",
   "language": "Rust",
@@ -16596,7 +16628,7 @@
   "created_day": "2021-08-07",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "tusen-ai/naive-ui",
@@ -18363,9 +18395,13 @@
   "name": "FlutterDouban",
   "owner": "kaina404",
   "url": "https://github.com/kaina404/FlutterDouban",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Flutter写的豆瓣客户端，含书影音小组市集等页面",
+  "tags_str": "安卓,跨平台",
+  "aliases": [
+   "Flutter豆瓣",
+   "豆瓣客户端",
+   "豆瓣App复刻"
+  ],
   "description": "🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。",
   "topics_str": "android,dart,flutter,ios",
   "language": "Dart",
@@ -18376,7 +18412,7 @@
   "created_day": "2019-01-21",
   "status": "2年未更新",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "yhuse/SunnyUI",
