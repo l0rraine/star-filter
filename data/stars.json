@@ -4,9 +4,12 @@
   "name": "strata-rdna3",
   "owner": "GrayWitch",
   "url": "https://github.com/GrayWitch/strata-rdna3",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用途不明的C++项目",
+  "tags_str": "工具集",
+  "aliases": [
+   "Strata的AMD版",
+   "RDNA3相关项目"
+  ],
   "description": "",
   "topics_str": "",
   "language": "C++",
@@ -17,16 +20,20 @@
   "created_day": "2026-12-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "sfumato-ai/seppia",
   "name": "seppia",
   "owner": "sfumato-ai",
   "url": "https://github.com/sfumato-ai/seppia",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "C++/CUDA裸机大模型推理服务，支持Qwen4等，718 tok/s",
+  "tags_str": "LLM,模型",
+  "aliases": [
+   "seppia推理",
+   "裸机大模型推理",
+   "高速LLM推理"
+  ],
   "description": "Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B, Qwen3.6-35B-A3B, NemoChonk-Nano-95B-A7B, Muse-Glimmer-1.5-30B & Inkling-2-Mini — 718 tok/s live chat (906 tok/s code DFlash2, 787 tok/s Native MTP), 1M context + Vision on one 24 GiB GPU, zero Python",
   "topics_str": "blackwell,cplusplus,cuda,gguf,inference,inkling,llm,llm-inference,llm-serving,local-llm,mistral,moe,muse-glimmer,nemochonk,nvfp4,quantization,qwen,qwen4,speculative-decoding,vlm",
   "language": "C++",
@@ -37,16 +44,20 @@
   "created_day": "2026-12-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "GXSZone/ClipboardX",
   "name": "ClipboardX",
   "owner": "GXSZone",
   "url": "https://github.com/GXSZone/ClipboardX",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "离线加密跨平台剪贴板管理器，带OCR识别和账号保险库",
+  "tags_str": "桌面,跨平台,安全",
+  "aliases": [
+   "剪贴板管理",
+   "加密剪贴板",
+   "账号密码保险库"
+  ],
   "description": "Fast, 100% offline, encrypted cross-platform clipboard manager & account vault built with Rust + GPUI — floating mini-capsule, smart hover preview, native OCR & zero telemetry.",
   "topics_str": "clipboard,clipboard-manager,cross-platform,desktop-app,encrypted,gpui,ocr,offline-first,password-vault,productivity,rust,sqlcipher",
   "language": "Rust",
@@ -57,16 +68,20 @@
   "created_day": "2026-05-16",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "qinglong-ql/mirbox",
   "name": "mirbox",
   "owner": "qinglong-ql",
   "url": "https://github.com/qinglong-ql/mirbox",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把ZIP/7z/RAR/ISO挂载成只读盘符不用解压，仅Windows",
+  "tags_str": "文件管理,Windows",
+  "aliases": [
+   "压缩包挂盘",
+   "不解压看压缩包",
+   "压缩包变盘符"
+  ],
   "description": "Mount ZIP/7z/RAR/ISO archives as a read-only drive letter, no extraction. Windows 10/11 · 6.9 MB · open source (GPL-3.0). 把压缩包挂成盘符，不用解压直接浏览。",
   "topics_str": "7zip,archive,archive-mount,compression,desktop,disk-space,file-manager,fuse,golang,iso,mount,portable,readonly,virtual-drive,windows,windows-11,winfsp,zip,zip-extractor,zip-mount",
   "language": "Go",
@@ -77,16 +92,19 @@
   "created_day": "2026-12-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "FirTech/ArchiveMount",
   "name": "ArchiveMount",
   "owner": "FirTech",
   "url": "https://github.com/FirTech/ArchiveMount",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "未写详细说明的归档压缩包挂载工具",
+  "tags_str": "文件管理",
+  "aliases": [
+   "压缩包挂载",
+   "归档文件挂盘"
+  ],
   "description": "Archive Mount  Tool",
   "topics_str": "",
   "language": "Rust",
@@ -97,16 +115,20 @@
   "created_day": "2022-03-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "InukaAsith/TwinDesk",
   "name": "TwinDesk",
   "owner": "InukaAsith",
   "url": "https://github.com/InukaAsith/TwinDesk",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把电脑和手机屏幕、文件、剪贴板、键鼠连成一体的协同工具",
+  "tags_str": "跨平台,桌面",
+  "aliases": [
+   "手机电脑协同",
+   "多设备互联",
+   "剪贴板共享"
+  ],
   "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
   "topics_str": "android,apple-ecosystem,connect,electron,file-sharing,intel-unison-alternative,ios,ios-windows,kde-connect-alternative,kvm,linux,macbook,macos,mouse-sharing,phone-link-alternative,productivity,screen-sharing,sidecar-alternative,synergy-alternative,windows",
   "language": "JavaScript",
@@ -117,16 +139,20 @@
   "created_day": "2026-10-14",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "HuhDept/WinRust",
   "name": "WinRust",
   "owner": "HuhDept",
   "url": "https://github.com/HuhDept/WinRust",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用Rust重写的Windows外壳，含任务栏、文件搜索和清理",
+  "tags_str": "Windows,桌面,文件管理",
+  "aliases": [
+   "WinRust外壳",
+   "Windows任务栏替换",
+   "Rust文件管理器"
+  ],
   "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
   "topics_str": "",
   "language": "Rust",
@@ -137,16 +163,20 @@
   "created_day": "2026-11-17",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "KernelScript-Repo/KernelScript",
   "name": "KernelScript",
   "owner": "KernelScript-Repo",
   "url": "https://github.com/KernelScript-Repo/KernelScript",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "安卓定时自动脚本，做企业微信钉钉打卡和12306大麦抢票",
+  "tags_str": "安卓,自动化,脚本",
+  "aliases": [
+   "安卓自动打卡",
+   "抢票脚本",
+   "钉钉打卡脚本"
+  ],
   "description": "安卓计划任务自动AI脚本-企业微信 钉钉打卡\\12306 大麦抢票\\自动化\\滴滴货拉拉抢单",
   "topics_str": "",
   "language": "HTML",
@@ -157,7 +187,7 @@
   "created_day": "2026-12-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "dingminhua/dsh-connect-workbuddy",
@@ -657,9 +687,13 @@
   "name": "plinth",
   "owner": "sc117-labs",
   "url": "https://github.com/sc117-labs/plinth",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Windows/Linux一键本地跑HF模型，自动选引擎，兼容OpenAI接口",
+  "tags_str": "LLM,部署",
+  "aliases": [
+   "一键本地大模型",
+   "自动选推理引擎",
+   "OpenAI兼容本地服务"
+  ],
   "description": "One-click local LLM inference for Windows and Linux: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves OpenAI- and Anthropic-compatible APIs",
   "topics_str": "gguf,inference-server,llama-cpp,llm,local-ai,openai-compatible,quantization,rust,tauri,windows",
   "language": "Rust",
@@ -670,7 +704,7 @@
   "created_day": "2026-12-07",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Seokwoooo/lucian-uxui-prompt",
