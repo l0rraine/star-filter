@@ -4,9 +4,13 @@
   "name": "FluidCursor",
   "owner": "lyfiiu",
   "url": "https://github.com/lyfiiu/FluidCursor",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "桌面动态变形鼠标指针和流体拖尾特效，支持Windows/macOS",
+  "tags_str": "桌面,Windows,macOS",
+  "aliases": [
+   "鼠标拖尾",
+   "鼠标指针特效",
+   "流体光标"
+  ],
   "description": "Ultra-smooth C++23 desktop dynamic morphing cursor & fluid trail (CPU/GPU tile SDF, 8 languages, Win10/11 + macOS Swift/Metal)",
   "topics_str": "cpp23,cursor,cursor-trail,desktop-overlay,direct3d11,hlsl,macos,windows",
   "language": "C++",
@@ -17,16 +21,20 @@
   "created_day": "2026-12-19",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "PathGao/MoonDigest",
   "name": "MoonDigest",
   "owner": "PathGao",
   "url": "https://github.com/PathGao/MoonDigest",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Chrome扩展用AI读B站和YouTube收藏视频，做字幕总结和分拣",
+  "tags_str": "插件,AI",
+  "aliases": [
+   "B站收藏夹整理",
+   "视频AI总结插件",
+   "收藏视频摘要"
+  ],
   "description": "用 AI 读完收藏的视频、整理 B 站收藏夹的 Chrome 扩展：字幕、AI 总结问答、收藏夹分拣，导出 Markdown，可选写入 Obsidian · Read and triage saved Bilibili & YouTube videos with AI: subtitles, AI summaries, favorites triage, Markdown and optional Obsidian export",
   "topics_str": "ai-summary,bilibili,chrome-extension,knowledge-management,llm,manifest-v3,markdown,obsidian,openai-compatible,productivity,subtitles,youtube",
   "language": "JavaScript",
@@ -37,16 +45,20 @@
   "created_day": "2026-09-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Eynnzerr/TelemetryCleaner",
   "name": "TelemetryCleaner",
   "owner": "Eynnzerr",
   "url": "https://github.com/Eynnzerr/TelemetryCleaner",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用Shizuku免Root清除国产安卓系统预装隐私采集模块",
+  "tags_str": "安卓,安全",
+  "aliases": [
+   "安卓去预装",
+   "免Root清系统模块",
+   "隐私采集清理"
+  ],
   "description": "基于 Shizuku 免 Root 清除国产安卓 SystemHelper、RegService 等系统预装隐私数据收集模块",
   "topics_str": "",
   "language": "Kotlin",
@@ -57,16 +69,20 @@
   "created_day": "2026-11-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "anefzaoui/misterdownloadmanager",
   "name": "misterdownloadmanager",
   "owner": "anefzaoui",
   "url": "https://github.com/anefzaoui/misterdownloadmanager",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Rust写的跨平台下载管理器，支持BT下载和debrid加速",
+  "tags_str": "下载,跨平台",
+  "aliases": [
+   "下载管理器",
+   "Rust下载工具",
+   "BT下载器"
+  ],
   "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
   "topics_str": "bittorrent-client,debrid,download-accelerator,download-manager,downloadmanager,egui,file-downloader,gallery-dl,idm,idm-alternative,internet-download-manager,m3u8-downloader,magnet,playlist-downloader,real-debrid,rust,torrent-client,video-downloader,youtube-downloader,yt-dlp",
   "language": "Rust",
@@ -77,16 +93,20 @@
   "created_day": "2026-10-29",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "maplexrain/unyra",
   "name": "unyra",
   "owner": "maplexrain",
   "url": "https://github.com/maplexrain/unyra",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地优先的AI学习伴侣桌面应用，支持探究式学习",
+  "tags_str": "AI,桌面",
+  "aliases": [
+   "AI学习助手",
+   "本地学习伴侣",
+   "探究学习软件"
+  ],
   "description": "Unyra · Exploratory learning: a local-first AI learning companion desktop app",
   "topics_str": "ai,desktop,education,electron,learning,react,typescript,windows",
   "language": "TypeScript",
@@ -97,7 +117,7 @@
   "created_day": "2026-09-29",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "GrayWitch/strata-rdna3",
