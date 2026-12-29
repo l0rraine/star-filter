@@ -4,9 +4,13 @@
   "name": "workbuddy2api-panel",
   "owner": "yreidev",
   "url": "https://github.com/yreidev/workbuddy2api-panel",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把腾讯WorkBuddy账号变OpenAI兼容API的多账号网关，带管理面板",
+  "tags_str": "LLM,代理,自托管",
+  "aliases": [
+   "WorkBuddy转API",
+   "腾讯WorkBuddy网关",
+   "WorkBuddy多账号"
+  ],
   "description": "把腾讯 WorkBuddy 账号变成 OpenAI 兼容 API 的多账号网关。请求头照官方桌面端逐项对齐，主备入口 + HTTPDNS 自动切换，国内 / 国际双域合池，企业号可用 Claude，签到与成长任务全自动，React 管理面板支持一键更新。原版 workbuddy2api-panel 的持续同步增强版，Docker / 单文件部署。",
   "topics_str": "account-pool,ai-gateway,api-gateway,claude,codebuddy,deepseek,docker,glm,golang,heroui,llm-gateway,openai,openai-api,openai-compatible,react,reverse-proxy,self-hosted,tencent,workbuddy,workbuddy2api",
   "language": "Go",
@@ -17,16 +21,20 @@
   "created_day": "2026-09-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "hawklithm/workbuddy2api",
   "name": "workbuddy2api",
   "owner": "hawklithm",
   "url": "https://github.com/hawklithm/workbuddy2api",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地多提供商LLM代理，提供OpenAI和Anthropic兼容接口与账号路由",
+  "tags_str": "代理,LLM,自托管",
+  "aliases": [
+   "WorkBuddy代理",
+   "本地LLM代理",
+   "多账号LLM网关"
+  ],
   "description": "A local multi-provider LLM proxy with OpenAI, Anthropic, and Responses-compatible APIs, account routing, usage tracking, and check-ins.",
   "topics_str": "account-management,ai-gateway,anthropic,codeart,dumate,llm-proxy,loomy,multi-provider,openai-compatible-api,python3,qoder,responses-api,token-usage,trae,traefik,workbuddy",
   "language": "Python",
@@ -37,16 +45,20 @@
   "created_day": "2026-08-14",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Tencent/libpag",
   "name": "libpag",
   "owner": "Tencent",
   "url": "https://github.com/Tencent/libpag",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "腾讯开源PAG动画渲染库，跨平台原生播放After Effects导出动画",
+  "tags_str": "库,音视频,跨平台",
+  "aliases": [
+   "PAG动画",
+   "AE动画播放",
+   "PAG渲染库"
+  ],
   "description": "The official rendering library for PAG (Portable Animated Graphics) files that renders After Effects animations natively across multiple platforms.",
   "topics_str": "after-effects,animation,keyframes,libpag,pag",
   "language": "C++",
@@ -57,16 +69,19 @@
   "created_day": "2020-09-22",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ueboxai/gdbox",
   "name": "gdbox",
   "owner": "ueboxai",
   "url": "https://github.com/ueboxai/gdbox",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "用途不明的TypeScript项目",
+  "tags_str": "工具集",
+  "aliases": [
+   "用途不明项目",
+   "类型不明项目"
+  ],
   "description": "",
   "topics_str": "",
   "language": "TypeScript",
@@ -77,7 +92,7 @@
   "created_day": "2026-10-15",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "lyfiiu/FluidCursor",
