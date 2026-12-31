@@ -4,9 +4,13 @@
   "name": "watermarks-remover",
   "owner": "guillaumemeyer",
   "url": "https://github.com/guillaumemeyer/watermarks-remover",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "清除自有内容里的AI水印，支持C2PA和SynthID等来源标记",
+  "tags_str": "AI,安全",
+  "aliases": [
+   "去AI水印",
+   "水印清除工具",
+   "去除SynthID水印"
+  ],
   "description": "A privacy-first app that strips AI watermarks from content you own.",
   "topics_str": "agent-skill,ai,anthropic,c2pa,chatgpt,claude,gemini,openai,provenance,synthid,watermark,watermark-detection,watermark-tools,watermarking,watermarks",
   "language": "Python",
@@ -17,16 +21,20 @@
   "created_day": "2026-08-11",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "xingkongliang/skills-manager",
   "name": "skills-manager",
   "owner": "xingkongliang",
   "url": "https://github.com/xingkongliang/skills-manager",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "桌面端管理同步AI Agent技能，兼容50多种编程工具",
+  "tags_str": "桌面,工具集,AI",
+  "aliases": [
+   "Agent技能管理",
+   "Skills管理器",
+   "AI技能同步"
+  ],
   "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
   "topics_str": "agent-skills,agent-skills-manager,ai-agents,ai-coding,claude-code,claude-code-skills,claude-skills,cli,codex,cursor,desktop-app,developer-tools,gemini-cli,github-copilot,opencode,rust,skills-management,skills-manager,tauri",
   "language": "Rust",
@@ -37,16 +45,20 @@
   "created_day": "2026-03-02",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Jinnrry/PMail",
   "name": "PMail",
   "owner": "Jinnrry",
   "url": "https://github.com/Jinnrry/PMail",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "私有化自建邮件服务器，可自托管收发邮件",
+  "tags_str": "自托管,后端",
+  "aliases": [
+   "自建邮箱服务器",
+   "私人邮件服务器",
+   "私有邮箱"
+  ],
   "description": "Private EMail Server",
   "topics_str": "",
   "language": "Go",
@@ -57,16 +69,20 @@
   "created_day": "2023-07-30",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "bilirec/bilirec",
   "name": "bilirec",
   "owner": "bilirec",
   "url": "https://github.com/bilirec/bilirec",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "B站直播录制与回放工具，低配设备可跑，支持手机端",
+  "tags_str": "音视频,安卓",
+  "aliases": [
+   "B站录播",
+   "直播录制工具",
+   "B站直播回放"
+  ],
   "description": "专为低配设备优化的 B 站直播录制与回放一体化工具，可在手机上运行。",
   "topics_str": "android,bilibili,bilibili-live,flv,hls,livestream,mobile,recorder,stream",
   "language": "Go",
@@ -77,16 +93,20 @@
   "created_day": "2025-12-30",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "eternity4719/HowToLiveBetter",
   "name": "HowToLiveBetter",
   "owner": "eternity4719",
   "url": "https://github.com/eternity4719/HowToLiveBetter",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "人生实用指南，涵盖防病急救、理财法律、社保育儿并标注出处",
+  "tags_str": "知识库,资源",
+  "aliases": [
+   "人生指南",
+   "高性价比生活指南",
+   "生活避坑指南"
+  ],
   "description": "高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。",
   "topics_str": "",
   "language": "HTML",
@@ -97,16 +117,20 @@
   "created_day": "2026-09-07",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "google-research/harness2",
   "name": "harness2",
   "owner": "google-research",
   "url": "https://github.com/google-research/harness2",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "谷歌开源的递归Agent框架，用于开放世界任务构建与基准评测",
+  "tags_str": "Agent,框架,AI",
+  "aliases": [
+   "谷歌递归代理",
+   "递归Agent框架",
+   "开放世界Agent评测"
+  ],
   "description": "",
   "topics_str": "",
   "language": "Python",
@@ -117,16 +141,20 @@
   "created_day": "2026-10-06",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "pywinauto/pywinauto",
   "name": "pywinauto",
   "owner": "pywinauto",
   "url": "https://github.com/pywinauto/pywinauto",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Python库，按控件文本属性自动化操作Windows桌面程序",
+  "tags_str": "Windows,自动化,库",
+  "aliases": [
+   "Windows界面自动化",
+   "桌面GUI自动化",
+   "Windows自动化测试"
+  ],
   "description": "Windows GUI Automation with Python (based on text properties)",
   "topics_str": "automation,gui,hooks,linux,python,python-library,pywinauto,qa,testing,testing-tools,ui-automated-tests,ui-automation,uiautomation,user-interface,win32api,windows,windows-api",
   "language": "Python",
@@ -137,16 +165,20 @@
   "created_day": "2015-05-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ciromattia/kcc",
   "name": "kcc",
   "owner": "ciromattia",
   "url": "https://github.com/ciromattia/kcc",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "Kindle漫画转换器，把漫画转成Kindle/Kobo等电纸书格式",
+  "tags_str": "工具集,图像",
+  "aliases": [
+   "Kindle漫画转换",
+   "漫画转EPUB",
+   "电纸书漫画转换"
+  ],
   "description": "KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.",
   "topics_str": "azw3,cbz,comics,eink,epub,kindle,kobo,koreader,manga,pdf,remarkable-tablet,webtoon,webtoons",
   "language": "Python",
@@ -157,16 +189,20 @@
   "created_day": "2012-11-30",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "opengeos/GeoLibre",
   "name": "GeoLibre",
   "owner": "opengeos",
   "url": "https://github.com/opengeos/GeoLibre",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "浏览器和桌面的GIS平台，可视化探索分析地理空间数据",
+  "tags_str": "前端,桌面",
+  "aliases": [
+   "地理信息平台",
+   "GIS可视化",
+   "地理数据分析"
+  ],
   "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
   "topics_str": "cesium,data-science,duckdb,geolibre,geospatial,gis,mapbox,maplibre,maplibre-gl-js,tauri-app",
   "language": "TypeScript",
@@ -177,16 +213,20 @@
   "created_day": "2026-05-27",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "JustVugg/colibri",
   "name": "colibri",
   "owner": "JustVugg",
   "url": "https://github.com/JustVugg/colibri",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "C写的MoE推理引擎，专家模型分放GPU、内存和NVMe流式运行",
+  "tags_str": "LLM,模型,部署",
+  "aliases": [
+   "MoE推理引擎",
+   "本地跑MoE",
+   "Colibri推理"
+  ],
   "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
   "topics_str": "",
   "language": "C",
@@ -197,16 +237,20 @@
   "created_day": "2026-07-01",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "h4ckf0r0day/obscura",
   "name": "obscura",
   "owner": "h4ckf0r0day",
   "url": "https://github.com/h4ckf0r0day/obscura",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "面向AI代理和网页抓取的无头浏览器，支持CDP和Playwright",
+  "tags_str": "爬虫,自动化,AI",
+  "aliases": [
+   "无头浏览器",
+   "AI浏览器",
+   "隐身无头浏览器"
+  ],
   "description": "The headless browser for AI agents and web scraping",
   "topics_str": "antidetect,antidetect-browser,browser,browser-automation,cdp,headless,playwright,puppeteer,rust",
   "language": "Rust",
@@ -217,16 +261,20 @@
   "created_day": "2026-04-13",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "t8y2/motty",
   "name": "motty",
   "owner": "t8y2",
   "url": "https://github.com/t8y2/motty",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "一体化桌面终端，集成SSH、SFTP、端口转发、VNC/RDP和AI助手",
+  "tags_str": "终端,远程,桌面",
+  "aliases": [
+   "SSH客户端",
+   "远程终端工具",
+   "端口转发工具"
+  ],
   "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
   "topics_str": "ai-assistant,docker,golang,homelab,nas,native,port-forwarding,rdp,self-hosted,sftp,ssh,ssh-client,terminal,viva,vnc,web-terminal",
   "language": "Go",
@@ -237,16 +285,20 @@
   "created_day": "2026-10-22",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "wireshark/wireshark",
   "name": "wireshark",
   "owner": "wireshark",
   "url": "https://github.com/wireshark/wireshark",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "开源网络抓包分析工具，Wireshark官方Git仓库只读镜像",
+  "tags_str": "网络,安全,监控",
+  "aliases": [
+   "抓包工具",
+   "网络分析",
+   "Wireshark镜像"
+  ],
   "description": "Read-only mirror of Wireshark's Git repository at https://gitlab.com/wireshark/wireshark. You're welcome to submit pull requests there.",
   "topics_str": "packet-capture,stratoshark,tshark,wireshark",
   "language": "C",
@@ -257,16 +309,20 @@
   "created_day": "2014-06-29",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ccch1mneyyy/dsh-Go",
   "name": "dsh-Go",
   "owner": "ccch1mneyyy",
   "url": "https://github.com/ccch1mneyyy/dsh-Go",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "把DeepSeek Harness等编程Agent装进手机的安卓应用，可远程控制电脑",
+  "tags_str": "安卓,Agent,AI",
+  "aliases": [
+   "手机跑DSH",
+   "手机编程Agent",
+   "DSH安卓版"
+  ],
   "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
   "topics_str": "ai-agent,android,android-app,coding-agent,deepseek,deepseek-harness,dsh,dsh-plugin,dsh-tui,flutter,llm",
   "language": "Dart",
@@ -277,16 +333,20 @@
   "created_day": "2026-10-25",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "EthanYoQ/Pagekin",
   "name": "Pagekin",
   "owner": "EthanYoQ",
   "url": "https://github.com/EthanYoQ/Pagekin",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地AI小说写作软件，支持章节蓝图、人物时间线和伏笔追踪",
+  "tags_str": "AI,桌面",
+  "aliases": [
+   "AI写小说",
+   "小说写作软件",
+   "网文写作工具"
+  ],
   "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
   "topics_str": "ai-novel,ai-writing,ai-writing-assistant,chinese,creative-writing,deepseek,desktop-app,electron,fiction-writing,local-first,long-form-fiction,novel-writing,novel-writing-software,ollama,openai,pagekin,webnovel,worldbuilding,writing-software,writing-tools",
   "language": "TypeScript",
@@ -297,16 +357,20 @@
   "created_day": "2026-06-20",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Leonxlnx/cinetic",
   "name": "cinetic",
   "owner": "Leonxlnx",
   "url": "https://github.com/Leonxlnx/cinetic",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "从代码生成电影级发布短片和动效设计，由编程Agent执导",
+  "tags_str": "视频,AI,自动化",
+  "aliases": [
+   "代码生成宣传片",
+   "Agent做视频",
+   "发布视频生成"
+  ],
   "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
   "topics_str": "agent-skills,claude-code,claude-skills,launch-video,motion-design,remotion",
   "language": "TypeScript",
@@ -317,16 +381,20 @@
   "created_day": "2026-09-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "yanggoumao2/paperscroll",
   "name": "paperscroll",
   "owner": "yanggoumao2",
   "url": "https://github.com/yanggoumao2/paperscroll",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "像刷短视频一样刷arXiv论文的自托管信息流，支持桌面和手机",
+  "tags_str": "自托管,知识库",
+  "aliases": [
+   "刷论文",
+   "论文信息流",
+   "arXiv刷论文"
+  ],
   "description": "Scroll new papers like short videos: arXiv, bioRxiv and top venues in a private, self-hosted feed (desktop, Android, iPhone)",
   "topics_str": "android,arxiv,capacitor,fastapi,paper-reading,recommender-system,research-tools,self-hosted",
   "language": "Python",
@@ -337,16 +405,20 @@
   "created_day": "2026-11-26",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "maziggy/bambuddy",
   "name": "bambuddy",
   "owner": "maziggy",
   "url": "https://github.com/maziggy/bambuddy",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "自托管的拓竹3D打印机管理中心，从单台到打印农场都能管",
+  "tags_str": "自托管,监控",
+  "aliases": [
+   "拓竹控制台",
+   "Bambu本地管理",
+   "3D打印农场管理"
+  ],
   "description": "Your Bambu Lab. No Cloud. Your Rules.  Self-hosted command center for Bambu Lab — from one A1 to an entire print farm. ",
   "topics_str": "3d-printer,3d-printing,3dprinting,3mf-files,bambu,bambu-lab,bambu-studio,bambulab,filament,filamentadmin,gcode,self-hosted,selfhosted",
   "language": "Python",
@@ -357,16 +429,20 @@
   "created_day": "2025-11-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "nyblnet/bento",
   "name": "bento",
   "owner": "nyblnet",
   "url": "https://github.com/nyblnet/bento",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "单文件办公套件，自托管使用演示文稿、幻灯片等Office工具",
+  "tags_str": "自托管,前端",
+  "aliases": [
+   "Bento办公",
+   "单文件Office",
+   "在线幻灯片"
+  ],
   "description": "Bento, the office suite that fits in a file",
   "topics_str": "mit-license,office,office-365,office-suite,office-tools,office365,open-source,powerpoint,self-hosted,single-page-app,slides,slideshare,slideshow,slideshow-gallery,slideshow-maker,slideshows",
   "language": "TypeScript",
@@ -377,16 +453,20 @@
   "created_day": "2026-07-17",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "alpaim/vecDir",
   "name": "vecDir",
   "owner": "alpaim",
   "url": "https://github.com/alpaim/vecDir",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地优先的多模态语义文件搜索工具，用本地LLM和向量检索",
+  "tags_str": "文件管理,AI",
+  "aliases": [
+   "语义搜文件",
+   "本地文件检索",
+   "多模态文件搜索"
+  ],
   "description": "Local-first privacy-minded multimodal semantic file search powered by Tauri, Rust, React, and SQLite. Supports local multimodal LLM/Embeddings via OpenAI API (Llama.cpp/LM Studio) and multimodal embeddings via vecBox",
   "topics_str": "ai,embeddings,llamacpp,llm,lmstudio,openai,privacy,react,rust,sqlite,tauri,typescript,vector",
   "language": "TypeScript",
@@ -397,16 +477,20 @@
   "created_day": "2025-12-05",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "AwesomeDog/soma",
   "name": "soma",
   "owner": "AwesomeDog",
   "url": "https://github.com/AwesomeDog/soma",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "离线本地语义搜索引擎，混合BM25、向量和HyDE搜文档影音",
+  "tags_str": "知识库,RAG",
+  "aliases": [
+   "本地搜索引擎",
+   "语义搜索",
+   "文件语义检索"
+  ],
   "description": "Local-first semantic search engine for your files — hybrid BM25 + vector + HyDE search over docs, PDFs, images, audio and video. 100% offline, single binary, CLI + Web UI + HTTP API.",
   "topics_str": "bm25,cli,desktop-search,embeddings,full-text-search,graalvm,hybrid-search,knowledge-base,llama-cpp,llm,local-first,ocr,offline,privacy,rag,search-engine,semantic-search,sqlite,sqlite-vec,vector-search",
   "language": "Java",
@@ -417,16 +501,20 @@
   "created_day": "2026-07-28",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "ARahim3/DigUp",
   "name": "DigUp",
   "owner": "ARahim3",
   "url": "https://github.com/ARahim3/DigUp",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "基于EmbeddingGemma的本地文件内容搜索，支持Mac、Windows和Linux",
+  "tags_str": "文件管理,AI,跨平台",
+  "aliases": [
+   "本地文件搜索",
+   "按内容搜文件",
+   "Mac文件搜索"
+  ],
   "description": "Search your computer by what's in your files: photos, PDFs, documents, recordings, videos and code. On-device on Mac, Windows and Linux, built on Google DeepMind's EmbeddingGemma 2.",
   "topics_str": "embeddinggemma,embeddings,file-search,linux,llama-cpp,local-first,macos,menubar-app,multimodal,on-device,semantic-search,swift,tauri,windows",
   "language": "Swift",
@@ -437,16 +525,20 @@
   "created_day": "2026-10-08",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "Ciao1019/kestray",
   "name": "kestray",
   "owner": "Ciao1019",
   "url": "https://github.com/Ciao1019/kestray",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "本地桌面全文搜索软件，可离线检索本机文件",
+  "tags_str": "文件管理,桌面",
+  "aliases": [
+   "桌面全文搜索",
+   "本地文件搜索",
+   "离线检索"
+  ],
   "description": "Local desktop full-text search software",
   "topics_str": "",
   "language": "Go",
@@ -457,7 +549,7 @@
   "created_day": "2026-12-18",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "jlcodes99/cockpit-tools",
