@@ -4,9 +4,13 @@
   "name": "frame-atlas",
   "owner": "lhlGitHub",
   "url": "https://github.com/lhlGitHub/frame-atlas",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "AI视频画风审美图鉴，收录32种画风参考图与创作提示词",
+  "tags_str": "资源,视频",
+  "aliases": [
+   "AI视频画风参考",
+   "画风图鉴",
+   "视频审美图鉴"
+  ],
   "description": "画风志 Frame Atlas · Hailey 的 AI 视频审美图鉴。两辑共 32 种画风、33 张参考图、103 组创作提示词与 13 条动态建议。",
   "topics_str": "",
   "language": "JavaScript",
@@ -17,16 +21,20 @@
   "created_day": "2026-12-13",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "haobyte/FinoTV",
   "name": "FinoTV",
   "owner": "haobyte",
   "url": "https://github.com/haobyte/FinoTV",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "开源安卓电视AI启动器，接自己的LLM看屏幕、控应用、语音点播",
+  "tags_str": "安卓,AI",
+  "aliases": [
+   "安卓TV启动器",
+   "电视AI助手",
+   "安卓电视语音点播"
+  ],
   "description": "An open-source AI launcher for Android TV — bring your own LLM to see the screen, operate apps, and play shows by voice across platforms",
   "topics_str": "",
   "language": "Kotlin",
@@ -37,7 +45,7 @@
   "created_day": "2026-12-16",
   "status": "活跃",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "guillaumemeyer/watermarks-remover",
@@ -14134,9 +14142,13 @@
   "name": "GitHub-Chinese-Top-Charts",
   "owner": "GrowingGit",
   "url": "https://github.com/GrowingGit/GitHub-Chinese-Top-Charts",
-  "summary": "",
-  "tags_str": "",
-  "aliases": [],
+  "summary": "GitHub中文排行榜，按语言分软件和资料榜找中文项目",
+  "tags_str": "资源,教程",
+  "aliases": [
+   "中文项目排行榜",
+   "GitHub中文榜单",
+   "中文开源榜"
+  ],
   "description": ":cn: GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。",
   "topics_str": "",
   "language": "Java",
@@ -14147,7 +14159,7 @@
   "created_day": "2019-09-05",
   "status": "2年未更新",
   "suggest_cat": "",
-  "pending": 1
+  "pending": 0
  },
  {
   "full_name": "wxWidgets/wxWidgets",
