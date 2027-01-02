@@ -1,4 +1,10 @@
 full_name	description	topics	language	url
-lhlGitHub/frame-atlas	画风志 Frame Atlas · Hailey 的 AI 视频审美图鉴。两辑共 32 种画风、33 张参考图、103 组创作提示词与 13 条动态建议。		JavaScript	https://github.com/lhlGitHub/frame-atlas
-haobyte/FinoTV	An open-source AI launcher for Android TV — bring your own LLM to see the screen, operate apps, and play shows by voice across platforms		Kotlin	https://github.com/haobyte/FinoTV
-GrowingGit/GitHub-Chinese-Top-Charts	:cn: GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。		Java	https://github.com/GrowingGit/GitHub-Chinese-Top-Charts
+minghe36/OctSum-app	章鱼总结是新一代十倍课程视频学习效率工具，开箱即用的AI 视频总结、视频下载软件，一键下载与总结B站视频，总结youtube视频，批量总结收藏夹视频，Download video and audio from 500+ sites, transcribe  and summarize, translate, or chat with your media	ai-video-summarizer,bilibili-video-summarizer,video-summarizer,video-to-notes,youtube-summarizer	JavaScript	https://github.com/minghe36/OctSum-app
+Nian27/CosyVoice3-MNN	CosyVoice3 local TTS on Android arm64 via MNN/OpenCL. Extracted from Legado Reading Archive. Distilled 2-step Flow. Honor Magic8 Pro verified.		C++	https://github.com/Nian27/CosyVoice3-MNN
+Thysrael/Horizon	📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达	aggregator,feishu-bot,llm,mcp,news,openclaw,personal-assistant,python,webhook	Python	https://github.com/Thysrael/Horizon
+di404/lvdou-tts	绿豆 TTS — 89 KB 的中文神经网络语音合成，在浏览器里离线运行		Python	https://github.com/di404/lvdou-tts
+cindulasai/text2midi	text2midi - AI-powered music composer. Generate multi-track MIDI compositions from text descriptions. No music knowledge required!		Python	https://github.com/cindulasai/text2midi
+Mukicheung/Cue	想看电影？Cue 一下就好 · 豆瓣想看自动收 4K 原盘 / 115 网盘离线入库 / 支持飞牛 fnOS、极空间、绿联、群晖 NAS 与 Mac·Windows 部署	115,4k,docker,dolby-vision,douban,emby,fnos,home-theater,infuse,jellyfin,media-server,nas,plex,qnap,self-hosted,synology,ugreen-nas,unraid,vidhub,zspace	Python	https://github.com/Mukicheung/Cue
+thingino/firmware	Open-source firmware for Ingenic SoC IP cameras	buildroot-external-tree,firmware,ingenic,ip-camera,ipc,ipcamera	Shell	https://github.com/thingino/firmware
+xkeyC/rs_caption	Offline live captions, translation and subtitles for Windows and Linux, with an Android companion app. Written in Rust. 离线实时字幕与翻译工具	android,linux,live-captions,llm,offline,onnxruntime,rust,speech-recognition,subtitles,translation,windows	Rust	https://github.com/xkeyC/rs_caption
+babysor/UniThroat	Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.	audio,beatbox,bioacoustics,browser,dsp,fdtd,mcp-server,offline,openai-compatible,physical-ai,physics-simulation,rust,singing,speech,synthesizer,text-to-speech,tts,voice-cloning,wasm,webgpu	Rust	https://github.com/babysor/UniThroat
